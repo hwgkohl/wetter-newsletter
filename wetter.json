@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-02T17:22:06+00:00",
+  "erzeugt": "2026-12-02T18:04:43+00:00",
   "quelle": "Kachelmannwetter / Meteologix AG",
   "quelle_2": "Open-Meteo (CC BY 4.0)",
   "hinweis_wind": "Kachelmann liefert Wind und Boeen in m/s. Ab dem 19.08.2026 werden sie mit 3,6 in km/h umgerechnet; der Rohwert steht in wind_ms_roh/boeen_ms_roh. Kachelmann-Wind und om_tage-Wind bleiben trotzdem unterschiedliche Groessen: om_tage fuehrt Tagesmaxima, Kachelmann offenbar einen Mittelwert. Bei den Boeen stimmen beide nach der Umrechnung ueberein, beim Mittelwind nicht.",
@@ -148,7 +148,7 @@
         "lat": 50.201,
         "lon": 8.578,
         "timeZone": "Europe/Berlin",
-        "run": "2026-12-02T18:22:09+01:00",
+        "run": "2026-12-02T19:04:46+01:00",
         "nextFullMoon": "2026-12-24T02:29:47+01:00",
         "nextNewMoon": "2026-12-09T01:52:49+01:00",
         "dailyData": [
@@ -852,23 +852,23 @@
         {
           "datum": "2026-12-03",
           "max": 4.2,
-          "min": 2.7,
+          "min": 2.6,
           "regen_prozent": 48,
-          "regen_mm": 5.15,
-          "wind_kmh": 4.0,
-          "boeen_kmh": 9.0,
+          "regen_mm": 5.4,
+          "wind_kmh": 5.4,
+          "boeen_kmh": 11.5,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 6.9,
+          "max": 6.8,
           "min": 4.2,
           "regen_prozent": 3,
           "regen_mm": 0.1,
-          "wind_kmh": 5.1,
-          "boeen_kmh": 21.2,
-          "sonne_std": 0.0,
+          "wind_kmh": 4.9,
+          "boeen_kmh": 22.7,
+          "sonne_std": 0.1,
           "text": "leichter Regen"
         }
       ],
@@ -989,19 +989,19 @@
         },
         {
           "zeit": "19:00",
-          "temp": 3.3,
+          "temp": 3.2,
           "regen_mm": 0.0,
           "regen_prozent": 5
         },
         {
           "zeit": "20:00",
-          "temp": 3.3,
+          "temp": 3.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 3.3,
+          "temp": 3.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -1163,7 +1163,7 @@
         "lat": 50.227,
         "lon": 8.618,
         "timeZone": "Europe/Berlin",
-        "run": "2026-12-02T18:22:11+01:00",
+        "run": "2026-12-02T19:04:48+01:00",
         "nextFullMoon": "2026-12-24T02:29:47+01:00",
         "nextNewMoon": "2026-12-09T01:52:49+01:00",
         "dailyData": [
@@ -1862,16 +1862,16 @@
           "wind_kmh": 8.9,
           "boeen_kmh": 22.0,
           "sonne_std": 0.8,
-          "text": "bedeckt"
+          "text": "Nebel"
         },
         {
           "datum": "2026-12-03",
           "max": 4.0,
-          "min": 2.6,
+          "min": 2.7,
           "regen_prozent": 48,
-          "regen_mm": 5.3,
-          "wind_kmh": 4.1,
-          "boeen_kmh": 9.7,
+          "regen_mm": 5.43,
+          "wind_kmh": 4.7,
+          "boeen_kmh": 11.5,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
@@ -1882,7 +1882,7 @@
           "regen_prozent": 3,
           "regen_mm": 0.1,
           "wind_kmh": 4.5,
-          "boeen_kmh": 12.0,
+          "boeen_kmh": 11.6,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         }
@@ -2004,7 +2004,7 @@
         },
         {
           "zeit": "19:00",
-          "temp": 3.5,
+          "temp": 3.4,
           "regen_mm": 0.0,
           "regen_prozent": 5
         },
@@ -2016,7 +2016,7 @@
         },
         {
           "zeit": "21:00",
-          "temp": 3.3,
+          "temp": 3.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -2042,7 +2042,7 @@
         "lat": 50.111,
         "lon": 8.682,
         "timeZone": "Europe/Berlin",
-        "run": "2026-12-02T18:22:13+01:00",
+        "run": "2026-12-02T19:04:48+01:00",
         "nextFullMoon": "2026-12-24T02:29:47+01:00",
         "nextNewMoon": "2026-12-09T01:52:49+01:00",
         "dailyData": [
@@ -2287,23 +2287,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.6,
-          "min": 3.2,
+          "max": 4.7,
+          "min": 3.3,
           "regen_prozent": 50,
-          "regen_mm": 4.05,
-          "wind_kmh": 4.8,
-          "boeen_kmh": 11.2,
+          "regen_mm": 4.0,
+          "wind_kmh": 4.2,
+          "boeen_kmh": 11.9,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.2,
+          "max": 7.3,
           "min": 4.6,
           "regen_prozent": 3,
           "regen_mm": 0.1,
-          "wind_kmh": 4.1,
-          "boeen_kmh": 10.7,
+          "wind_kmh": 4.5,
+          "boeen_kmh": 11.3,
           "sonne_std": 0.7,
           "text": "leichter Regen"
         }
@@ -2419,7 +2419,7 @@
         },
         {
           "zeit": "18:00",
-          "temp": 4.6,
+          "temp": 4.5,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
@@ -2431,7 +2431,7 @@
         },
         {
           "zeit": "20:00",
-          "temp": 4.2,
+          "temp": 4.1,
           "regen_mm": 0.0,
           "regen_prozent": 8
         },
@@ -2443,13 +2443,13 @@
         },
         {
           "zeit": "22:00",
-          "temp": 3.6,
+          "temp": 3.8,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
         {
           "zeit": "23:00",
-          "temp": 3.3,
+          "temp": 3.6,
           "regen_mm": 0.0,
           "regen_prozent": 8
         }
@@ -2468,23 +2468,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.6,
-          "min": 3.2,
+          "max": 4.7,
+          "min": 3.3,
           "regen_prozent": 50,
-          "regen_mm": 4.05,
-          "wind_kmh": 4.8,
-          "boeen_kmh": 11.2,
+          "regen_mm": 4.0,
+          "wind_kmh": 4.2,
+          "boeen_kmh": 11.9,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.2,
+          "max": 7.3,
           "min": 4.6,
           "regen_prozent": 3,
           "regen_mm": 0.1,
-          "wind_kmh": 4.1,
-          "boeen_kmh": 10.7,
+          "wind_kmh": 4.5,
+          "boeen_kmh": 11.3,
           "sonne_std": 0.7,
           "text": "leichter Regen"
         }
@@ -2624,7 +2624,7 @@
         "lat": 51.816,
         "lon": 3.925,
         "timeZone": "Europe/Amsterdam",
-        "run": "2026-12-02T18:22:15+01:00",
+        "run": "2026-12-02T19:04:50+01:00",
         "nextFullMoon": "2026-12-24T02:29:47+01:00",
         "nextNewMoon": "2026-12-09T01:52:49+01:00",
         "dailyData": [
@@ -3326,10 +3326,10 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 8.4,
+          "max": 8.7,
           "min": 5.9,
           "regen_prozent": 92,
-          "regen_mm": 0.9,
+          "regen_mm": 0.7,
           "wind_kmh": 29.9,
           "boeen_kmh": 49.0,
           "sonne_std": 0.9,
@@ -3337,23 +3337,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 7.9,
-          "min": 6.5,
+          "max": 8.1,
+          "min": 7.1,
           "regen_prozent": 74,
-          "regen_mm": 6.5,
-          "wind_kmh": 15.8,
-          "boeen_kmh": 27.7,
+          "regen_mm": 7.9,
+          "wind_kmh": 15.5,
+          "boeen_kmh": 27.0,
           "sonne_std": 0.0,
           "text": "Nieselregen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.0,
-          "min": 5.6,
+          "max": 7.6,
+          "min": 5.5,
           "regen_prozent": 2,
-          "regen_mm": 1.1,
-          "wind_kmh": 11.5,
-          "boeen_kmh": 20.9,
+          "regen_mm": 1.4,
+          "wind_kmh": 12.2,
+          "boeen_kmh": 21.6,
           "sonne_std": 0.0,
           "text": "Nieselregen"
         }
@@ -3457,50 +3457,50 @@
         },
         {
           "zeit": "16:00",
-          "temp": 8.4,
+          "temp": 8.7,
           "regen_mm": 0.1,
           "regen_prozent": 0
         },
         {
           "zeit": "17:00",
-          "temp": 8.3,
+          "temp": 8.6,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
         {
           "zeit": "18:00",
-          "temp": 8.2,
+          "temp": 8.5,
           "regen_mm": 0.0,
           "regen_prozent": 6
         },
         {
           "zeit": "19:00",
-          "temp": 8.1,
+          "temp": 8.4,
           "regen_mm": 0.0,
           "regen_prozent": 12
         },
         {
           "zeit": "20:00",
-          "temp": 8.1,
+          "temp": 8.3,
           "regen_mm": 0.0,
           "regen_prozent": 20
         },
         {
           "zeit": "21:00",
-          "temp": 8.1,
+          "temp": 8.4,
           "regen_mm": 0.0,
           "regen_prozent": 29
         },
         {
           "zeit": "22:00",
-          "temp": 8.0,
+          "temp": 8.4,
           "regen_mm": 0.1,
           "regen_prozent": 39
         },
         {
           "zeit": "23:00",
-          "temp": 7.9,
-          "regen_mm": 0.2,
+          "temp": 8.3,
+          "regen_mm": 0.0,
           "regen_prozent": 50
         }
       ]
@@ -3523,24 +3523,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 5.2,
-          "min": 0.9,
+          "max": 5.1,
+          "min": 0.8,
           "regen_prozent": 18,
           "regen_mm": 0.0,
-          "wind_kmh": 9.9,
-          "boeen_kmh": 24.8,
+          "wind_kmh": 9.7,
+          "boeen_kmh": 24.1,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
           "max": 2.3,
-          "min": -2.2,
+          "min": -1.1,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 5.9,
           "boeen_kmh": 13.3,
-          "sonne_std": 0.3,
+          "sonne_std": 0.0,
           "text": "Nebel"
         }
       ],
@@ -3655,7 +3655,7 @@
         },
         {
           "zeit": "18:00",
-          "temp": 0.0,
+          "temp": -0.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -3679,7 +3679,7 @@
         },
         {
           "zeit": "22:00",
-          "temp": 0.1,
+          "temp": 0.0,
           "regen_mm": 0.0,
           "regen_prozent": 10
         },
@@ -3704,24 +3704,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 5.2,
-          "min": 0.9,
+          "max": 5.1,
+          "min": 0.8,
           "regen_prozent": 18,
           "regen_mm": 0.0,
-          "wind_kmh": 9.9,
-          "boeen_kmh": 24.8,
+          "wind_kmh": 9.7,
+          "boeen_kmh": 24.1,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
           "max": 2.3,
-          "min": -2.2,
+          "min": -1.1,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 5.9,
           "boeen_kmh": 13.3,
-          "sonne_std": 0.3,
+          "sonne_std": 0.0,
           "text": "Nebel"
         }
       ],
@@ -3745,23 +3745,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 3.3,
-          "min": 0.5,
+          "max": 3.2,
+          "min": 0.9,
           "regen_prozent": 5,
           "regen_mm": 0.0,
-          "wind_kmh": 6.8,
-          "boeen_kmh": 14.4,
+          "wind_kmh": 7.5,
+          "boeen_kmh": 15.5,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
           "max": 3.4,
-          "min": -0.9,
+          "min": -0.8,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 5.5,
-          "boeen_kmh": 11.6,
+          "boeen_kmh": 12.2,
           "sonne_std": 0.0,
           "text": "Nebel"
         }
@@ -3877,13 +3877,13 @@
         },
         {
           "zeit": "18:00",
-          "temp": 0.1,
+          "temp": -0.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": -0.4,
+          "temp": -0.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -3907,7 +3907,7 @@
         },
         {
           "zeit": "23:00",
-          "temp": 0.1,
+          "temp": 0.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         }
@@ -3926,23 +3926,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 3.3,
-          "min": 0.5,
+          "max": 3.2,
+          "min": 0.9,
           "regen_prozent": 5,
           "regen_mm": 0.0,
-          "wind_kmh": 6.8,
-          "boeen_kmh": 14.4,
+          "wind_kmh": 7.5,
+          "boeen_kmh": 15.5,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
           "max": 3.4,
-          "min": -0.9,
+          "min": -0.8,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 5.5,
-          "boeen_kmh": 11.6,
+          "boeen_kmh": 12.2,
           "sonne_std": 0.0,
           "text": "Nebel"
         }
@@ -3957,34 +3957,34 @@
         {
           "datum": "2026-12-02",
           "max": 4.8,
-          "min": 1.7,
+          "min": 1.9,
           "regen_prozent": 3,
           "regen_mm": 0.0,
           "wind_kmh": 7.4,
           "boeen_kmh": 16.9,
           "sonne_std": 0.0,
-          "text": "Nebel"
+          "text": "bedeckt"
         },
         {
           "datum": "2026-12-03",
-          "max": 4.6,
-          "min": 2.4,
+          "max": 4.5,
+          "min": 2.2,
           "regen_prozent": 50,
-          "regen_mm": 4.65,
-          "wind_kmh": 1.8,
+          "regen_mm": 6.25,
+          "wind_kmh": 2.1,
           "boeen_kmh": 5.4,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.1,
+          "max": 7.2,
           "min": 2.9,
           "regen_prozent": 3,
           "regen_mm": 0.0,
-          "wind_kmh": 2.7,
-          "boeen_kmh": 6.5,
-          "sonne_std": 1.1,
+          "wind_kmh": 3.1,
+          "boeen_kmh": 6.8,
+          "sonne_std": 1.0,
           "text": "leichter Regen"
         }
       ],
@@ -4105,31 +4105,31 @@
         },
         {
           "zeit": "19:00",
-          "temp": 2.5,
+          "temp": 2.6,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 1.8,
+          "temp": 2.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 1.8,
+          "temp": 2.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 1.9,
+          "temp": 2.4,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
         {
           "zeit": "23:00",
-          "temp": 2.2,
+          "temp": 2.5,
           "regen_mm": 0.0,
           "regen_prozent": 3
         }
@@ -4138,34 +4138,34 @@
         {
           "datum": "2026-12-02",
           "max": 4.8,
-          "min": 1.7,
+          "min": 1.9,
           "regen_prozent": 3,
           "regen_mm": 0.0,
           "wind_kmh": 7.4,
           "boeen_kmh": 16.9,
           "sonne_std": 0.0,
-          "text": "Nebel"
+          "text": "bedeckt"
         },
         {
           "datum": "2026-12-03",
-          "max": 4.6,
-          "min": 2.4,
+          "max": 4.5,
+          "min": 2.2,
           "regen_prozent": 50,
-          "regen_mm": 4.65,
-          "wind_kmh": 1.8,
+          "regen_mm": 6.25,
+          "wind_kmh": 2.1,
           "boeen_kmh": 5.4,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.1,
+          "max": 7.2,
           "min": 2.9,
           "regen_prozent": 3,
           "regen_mm": 0.0,
-          "wind_kmh": 2.7,
-          "boeen_kmh": 6.5,
-          "sonne_std": 1.1,
+          "wind_kmh": 3.1,
+          "boeen_kmh": 6.8,
+          "sonne_std": 1.0,
           "text": "leichter Regen"
         }
       ],
@@ -4200,7 +4200,7 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 14.5,
+          "max": 14.4,
           "min": 10.1,
           "regen_prozent": 0,
           "regen_mm": 0.0,
@@ -4381,7 +4381,7 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 14.5,
+          "max": 14.4,
           "min": 10.1,
           "regen_prozent": 0,
           "regen_mm": 0.0,
@@ -4844,7 +4844,7 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 5.0,
+          "max": 5.2,
           "min": -0.8,
           "regen_prozent": 55,
           "regen_mm": 0.0,
@@ -4855,19 +4855,19 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 6.8,
+          "max": 7.0,
           "min": 2.8,
           "regen_prozent": 13,
           "regen_mm": 0.0,
-          "wind_kmh": 8.0,
-          "boeen_kmh": 18.0,
+          "wind_kmh": 7.9,
+          "boeen_kmh": 18.7,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
           "max": 2.8,
-          "min": -0.6,
+          "min": -0.9,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 4.2,
@@ -4993,25 +4993,25 @@
         },
         {
           "zeit": "19:00",
-          "temp": 4.9,
+          "temp": 5.0,
           "regen_mm": 0.0,
           "regen_prozent": 55
         },
         {
           "zeit": "20:00",
-          "temp": 4.9,
+          "temp": 5.0,
           "regen_mm": 0.0,
           "regen_prozent": 43
         },
         {
           "zeit": "21:00",
-          "temp": 4.9,
+          "temp": 5.0,
           "regen_mm": 0.0,
           "regen_prozent": 18
         },
         {
           "zeit": "22:00",
-          "temp": 4.9,
+          "temp": 5.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -5025,7 +5025,7 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 5.0,
+          "max": 5.2,
           "min": -0.8,
           "regen_prozent": 55,
           "regen_mm": 0.0,
@@ -5036,19 +5036,19 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 6.8,
+          "max": 7.0,
           "min": 2.8,
           "regen_prozent": 13,
           "regen_mm": 0.0,
-          "wind_kmh": 8.0,
-          "boeen_kmh": 18.0,
+          "wind_kmh": 7.9,
+          "boeen_kmh": 18.7,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
           "max": 2.8,
-          "min": -0.6,
+          "min": -0.9,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 4.2,
@@ -5077,23 +5077,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 3.8,
-          "min": 2.4,
+          "max": 3.9,
+          "min": 2.5,
           "regen_prozent": 40,
-          "regen_mm": 6.2,
-          "wind_kmh": 6.4,
-          "boeen_kmh": 11.9,
+          "regen_mm": 6.23,
+          "wind_kmh": 7.5,
+          "boeen_kmh": 14.0,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.0,
+          "max": 6.8,
           "min": 3.5,
           "regen_prozent": 3,
           "regen_mm": 0.2,
-          "wind_kmh": 4.3,
-          "boeen_kmh": 8.8,
+          "wind_kmh": 4.5,
+          "boeen_kmh": 9.0,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         }
@@ -5209,7 +5209,7 @@
         },
         {
           "zeit": "18:00",
-          "temp": 3.6,
+          "temp": 3.5,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
@@ -5221,13 +5221,13 @@
         },
         {
           "zeit": "20:00",
-          "temp": 3.4,
+          "temp": 3.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 3.2,
+          "temp": 3.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -5239,7 +5239,7 @@
         },
         {
           "zeit": "23:00",
-          "temp": 2.9,
+          "temp": 3.0,
           "regen_mm": 0.0,
           "regen_prozent": 3
         }
@@ -5258,23 +5258,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 3.8,
-          "min": 2.4,
+          "max": 3.9,
+          "min": 2.5,
           "regen_prozent": 40,
-          "regen_mm": 6.2,
-          "wind_kmh": 6.4,
-          "boeen_kmh": 11.9,
+          "regen_mm": 6.23,
+          "wind_kmh": 7.5,
+          "boeen_kmh": 14.0,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.0,
+          "max": 6.8,
           "min": 3.5,
           "regen_prozent": 3,
           "regen_mm": 0.2,
-          "wind_kmh": 4.3,
-          "boeen_kmh": 8.8,
+          "wind_kmh": 4.5,
+          "boeen_kmh": 9.0,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         }
@@ -5299,24 +5299,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 7.1,
+          "max": 6.8,
           "min": 5.3,
           "regen_prozent": 70,
-          "regen_mm": 3.4,
-          "wind_kmh": 11.2,
-          "boeen_kmh": 21.6,
+          "regen_mm": 4.9,
+          "wind_kmh": 10.4,
+          "boeen_kmh": 19.8,
           "sonne_std": 0.0,
           "text": "Nieselregen"
         },
         {
           "datum": "2026-12-04",
-          "max": 8.9,
-          "min": 4.6,
+          "max": 8.7,
+          "min": 6.0,
           "regen_prozent": 3,
-          "regen_mm": 0.4,
-          "wind_kmh": 7.6,
-          "boeen_kmh": 16.9,
-          "sonne_std": 2.3,
+          "regen_mm": 5.6,
+          "wind_kmh": 9.7,
+          "boeen_kmh": 19.8,
+          "sonne_std": 3.5,
           "text": "Nieselregen"
         }
       ],
@@ -5419,49 +5419,49 @@
         },
         {
           "zeit": "16:00",
-          "temp": 5.9,
+          "temp": 5.5,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "17:00",
-          "temp": 5.4,
-          "regen_mm": 0.0,
-          "regen_prozent": 0
-        },
-        {
-          "zeit": "18:00",
           "temp": 5.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
+          "zeit": "18:00",
+          "temp": 5.2,
+          "regen_mm": 0.0,
+          "regen_prozent": 0
+        },
+        {
           "zeit": "19:00",
-          "temp": 5.1,
+          "temp": 5.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 5.1,
+          "temp": 5.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 5.1,
+          "temp": 5.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 5.2,
+          "temp": 5.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "23:00",
-          "temp": 5.2,
+          "temp": 5.4,
           "regen_mm": 0.0,
           "regen_prozent": 4
         }
@@ -5480,24 +5480,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 7.1,
+          "max": 6.8,
           "min": 5.3,
           "regen_prozent": 70,
-          "regen_mm": 3.4,
-          "wind_kmh": 11.2,
-          "boeen_kmh": 21.6,
+          "regen_mm": 4.9,
+          "wind_kmh": 10.4,
+          "boeen_kmh": 19.8,
           "sonne_std": 0.0,
           "text": "Nieselregen"
         },
         {
           "datum": "2026-12-04",
-          "max": 8.9,
-          "min": 4.6,
+          "max": 8.7,
+          "min": 6.0,
           "regen_prozent": 3,
-          "regen_mm": 0.4,
-          "wind_kmh": 7.6,
-          "boeen_kmh": 16.9,
-          "sonne_std": 2.3,
+          "regen_mm": 5.6,
+          "wind_kmh": 9.7,
+          "boeen_kmh": 19.8,
+          "sonne_std": 3.5,
           "text": "Nieselregen"
         }
       ],
@@ -5521,11 +5521,11 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.0,
-          "min": 1.8,
+          "max": 4.1,
+          "min": 1.9,
           "regen_prozent": 45,
-          "regen_mm": 6.05,
-          "wind_kmh": 5.4,
+          "regen_mm": 6.1,
+          "wind_kmh": 4.8,
           "boeen_kmh": 9.4,
           "sonne_std": 0.0,
           "text": "leichter Regen"
@@ -5537,7 +5537,7 @@
           "regen_prozent": 3,
           "regen_mm": 0.1,
           "wind_kmh": 4.7,
-          "boeen_kmh": 10.1,
+          "boeen_kmh": 9.5,
           "sonne_std": 1.1,
           "text": "leichter Regen"
         }
@@ -5659,31 +5659,31 @@
         },
         {
           "zeit": "19:00",
-          "temp": 2.5,
+          "temp": 2.4,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
         {
           "zeit": "20:00",
-          "temp": 2.5,
+          "temp": 2.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 2.5,
+          "temp": 2.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 2.7,
+          "temp": 2.6,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
         {
           "zeit": "23:00",
-          "temp": 2.6,
+          "temp": 2.7,
           "regen_mm": 0.0,
           "regen_prozent": 5
         }
@@ -5702,11 +5702,11 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.0,
-          "min": 1.8,
+          "max": 4.1,
+          "min": 1.9,
           "regen_prozent": 45,
-          "regen_mm": 6.05,
-          "wind_kmh": 5.4,
+          "regen_mm": 6.1,
+          "wind_kmh": 4.8,
           "boeen_kmh": 9.4,
           "sonne_std": 0.0,
           "text": "leichter Regen"
@@ -5718,7 +5718,7 @@
           "regen_prozent": 3,
           "regen_mm": 0.1,
           "wind_kmh": 4.7,
-          "boeen_kmh": 10.1,
+          "boeen_kmh": 9.5,
           "sonne_std": 1.1,
           "text": "leichter Regen"
         }
@@ -5732,7 +5732,7 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 18.5,
+          "max": 18.2,
           "min": 12.5,
           "regen_prozent": 96,
           "regen_mm": 23.7,
@@ -5743,22 +5743,22 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 18.2,
+          "max": 18.1,
           "min": 13.2,
           "regen_prozent": 9,
-          "regen_mm": 0.4,
+          "regen_mm": 0.0,
           "wind_kmh": 13.4,
           "boeen_kmh": 22.3,
           "sonne_std": 4.3,
-          "text": "Nieselregen"
+          "text": "bedeckt"
         },
         {
           "datum": "2026-12-04",
-          "max": 19.6,
-          "min": 12.1,
+          "max": 19.3,
+          "min": 12.2,
           "regen_prozent": 17,
           "regen_mm": 0.0,
-          "wind_kmh": 13.6,
+          "wind_kmh": 28.8,
           "boeen_kmh": 21.2,
           "sonne_std": 7.1,
           "text": "bedeckt"
@@ -5875,13 +5875,13 @@
         },
         {
           "zeit": "18:00",
-          "temp": 15.0,
+          "temp": 15.5,
           "regen_mm": 0.0,
           "regen_prozent": 1
         },
         {
           "zeit": "19:00",
-          "temp": 16.3,
+          "temp": 16.4,
           "regen_mm": 0.0,
           "regen_prozent": 1
         },
@@ -5893,19 +5893,19 @@
         },
         {
           "zeit": "21:00",
-          "temp": 18.3,
+          "temp": 18.2,
           "regen_mm": 0.0,
           "regen_prozent": 1
         },
         {
           "zeit": "22:00",
-          "temp": 18.5,
+          "temp": 18.2,
           "regen_mm": 0.0,
           "regen_prozent": 1
         },
         {
           "zeit": "23:00",
-          "temp": 18.5,
+          "temp": 18.2,
           "regen_mm": 0.0,
           "regen_prozent": 1
         }
@@ -5913,7 +5913,7 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 18.5,
+          "max": 18.2,
           "min": 12.5,
           "regen_prozent": 96,
           "regen_mm": 23.7,
@@ -5924,22 +5924,22 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 18.2,
+          "max": 18.1,
           "min": 13.2,
           "regen_prozent": 9,
-          "regen_mm": 0.4,
+          "regen_mm": 0.0,
           "wind_kmh": 13.4,
           "boeen_kmh": 22.3,
           "sonne_std": 4.3,
-          "text": "Nieselregen"
+          "text": "bedeckt"
         },
         {
           "datum": "2026-12-04",
-          "max": 19.6,
-          "min": 12.1,
+          "max": 19.3,
+          "min": 12.2,
           "regen_prozent": 17,
           "regen_mm": 0.0,
-          "wind_kmh": 13.6,
+          "wind_kmh": 28.8,
           "boeen_kmh": 21.2,
           "sonne_std": 7.1,
           "text": "bedeckt"
@@ -6187,24 +6187,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 30.5,
-          "min": 22.4,
+          "max": 30.6,
+          "min": 22.6,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 19.5,
-          "boeen_kmh": 29.5,
-          "sonne_std": 8.4,
+          "wind_kmh": 20.2,
+          "boeen_kmh": 30.2,
+          "sonne_std": 10.0,
           "text": "klar"
         },
         {
           "datum": "2026-12-04",
-          "max": 27.1,
-          "min": 23.2,
+          "max": 27.4,
+          "min": 23.5,
           "regen_prozent": 38,
-          "regen_mm": 0.8,
-          "wind_kmh": 26.4,
-          "boeen_kmh": 40.7,
-          "sonne_std": 9.0,
+          "regen_mm": 0.7,
+          "wind_kmh": 27.1,
+          "boeen_kmh": 42.1,
+          "sonne_std": 8.7,
           "text": "klar"
         }
       ],
@@ -6289,31 +6289,31 @@
         },
         {
           "zeit": "13:00",
-          "temp": 30.2,
+          "temp": 30.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "14:00",
-          "temp": 29.7,
+          "temp": 29.5,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "15:00",
-          "temp": 28.2,
+          "temp": 27.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "16:00",
-          "temp": 26.8,
+          "temp": 26.6,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "17:00",
-          "temp": 25.9,
+          "temp": 25.6,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -6325,13 +6325,13 @@
         },
         {
           "zeit": "19:00",
-          "temp": 24.9,
+          "temp": 24.8,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 24.2,
+          "temp": 24.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -6343,13 +6343,13 @@
         },
         {
           "zeit": "22:00",
-          "temp": 23.5,
+          "temp": 23.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "23:00",
-          "temp": 23.2,
+          "temp": 23.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         }
@@ -6368,24 +6368,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 30.5,
-          "min": 22.4,
+          "max": 30.6,
+          "min": 22.6,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 19.5,
-          "boeen_kmh": 29.5,
-          "sonne_std": 8.4,
+          "wind_kmh": 20.2,
+          "boeen_kmh": 30.2,
+          "sonne_std": 10.0,
           "text": "klar"
         },
         {
           "datum": "2026-12-04",
-          "max": 27.1,
-          "min": 23.2,
+          "max": 27.4,
+          "min": 23.5,
           "regen_prozent": 38,
-          "regen_mm": 0.8,
-          "wind_kmh": 26.4,
-          "boeen_kmh": 40.7,
-          "sonne_std": 9.0,
+          "regen_mm": 0.7,
+          "wind_kmh": 27.1,
+          "boeen_kmh": 42.1,
+          "sonne_std": 8.7,
           "text": "klar"
         }
       ],
@@ -6409,23 +6409,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.3,
-          "min": 2.7,
+          "max": 4.4,
+          "min": 2.9,
           "regen_prozent": 40,
-          "regen_mm": 5.6,
-          "wind_kmh": 4.7,
-          "boeen_kmh": 10.8,
+          "regen_mm": 4.32,
+          "wind_kmh": 5.1,
+          "boeen_kmh": 10.4,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.2,
+          "max": 7.1,
           "min": 4.2,
           "regen_prozent": 0,
           "regen_mm": 0.1,
-          "wind_kmh": 5.1,
-          "boeen_kmh": 10.9,
+          "wind_kmh": 5.4,
+          "boeen_kmh": 11.9,
           "sonne_std": 0.3,
           "text": "leichter Regen"
         }
@@ -6541,13 +6541,13 @@
         },
         {
           "zeit": "18:00",
-          "temp": 4.4,
+          "temp": 4.3,
           "regen_mm": 0.0,
           "regen_prozent": 8
         },
         {
           "zeit": "19:00",
-          "temp": 4.2,
+          "temp": 4.1,
           "regen_mm": 0.0,
           "regen_prozent": 5
         },
@@ -6565,13 +6565,13 @@
         },
         {
           "zeit": "22:00",
-          "temp": 3.5,
+          "temp": 3.6,
           "regen_mm": 0.0,
           "regen_prozent": 5
         },
         {
           "zeit": "23:00",
-          "temp": 3.2,
+          "temp": 3.5,
           "regen_mm": 0.0,
           "regen_prozent": 5
         }
@@ -6590,23 +6590,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.3,
-          "min": 2.7,
+          "max": 4.4,
+          "min": 2.9,
           "regen_prozent": 40,
-          "regen_mm": 5.6,
-          "wind_kmh": 4.7,
-          "boeen_kmh": 10.8,
+          "regen_mm": 4.32,
+          "wind_kmh": 5.1,
+          "boeen_kmh": 10.4,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.2,
+          "max": 7.1,
           "min": 4.2,
           "regen_prozent": 0,
           "regen_mm": 0.1,
-          "wind_kmh": 5.1,
-          "boeen_kmh": 10.9,
+          "wind_kmh": 5.4,
+          "boeen_kmh": 11.9,
           "sonne_std": 0.3,
           "text": "leichter Regen"
         }
@@ -6631,23 +6631,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.3,
+          "max": 4.2,
           "min": 2.9,
           "regen_prozent": 53,
-          "regen_mm": 4.23,
-          "wind_kmh": 3.0,
-          "boeen_kmh": 5.4,
+          "regen_mm": 5.3,
+          "wind_kmh": 2.8,
+          "boeen_kmh": 5.0,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 6.5,
+          "max": 6.6,
           "min": 4.0,
           "regen_prozent": 3,
           "regen_mm": 0.1,
-          "wind_kmh": 6.7,
-          "boeen_kmh": 30.2,
+          "wind_kmh": 6.6,
+          "boeen_kmh": 28.1,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         }
@@ -6763,25 +6763,25 @@
         },
         {
           "zeit": "18:00",
-          "temp": 3.4,
+          "temp": 3.2,
           "regen_mm": 0.0,
           "regen_prozent": 5
         },
         {
           "zeit": "19:00",
-          "temp": 3.2,
-          "regen_mm": 0.0,
-          "regen_prozent": 0
-        },
-        {
-          "zeit": "20:00",
           "temp": 3.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
+          "zeit": "20:00",
+          "temp": 2.9,
+          "regen_mm": 0.0,
+          "regen_prozent": 0
+        },
+        {
           "zeit": "21:00",
-          "temp": 3.1,
+          "temp": 3.0,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
@@ -6793,7 +6793,7 @@
         },
         {
           "zeit": "23:00",
-          "temp": 3.1,
+          "temp": 3.0,
           "regen_mm": 0.0,
           "regen_prozent": 10
         }
@@ -6812,23 +6812,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.3,
+          "max": 4.2,
           "min": 2.9,
           "regen_prozent": 53,
-          "regen_mm": 4.23,
-          "wind_kmh": 3.0,
-          "boeen_kmh": 5.4,
+          "regen_mm": 5.3,
+          "wind_kmh": 2.8,
+          "boeen_kmh": 5.0,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 6.5,
+          "max": 6.6,
           "min": 4.0,
           "regen_prozent": 3,
           "regen_mm": 0.1,
-          "wind_kmh": 6.7,
-          "boeen_kmh": 30.2,
+          "wind_kmh": 6.6,
+          "boeen_kmh": 28.1,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         }
@@ -6853,24 +6853,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 6.0,
+          "max": 5.7,
           "min": 3.4,
           "regen_prozent": 35,
           "regen_mm": 0.0,
-          "wind_kmh": 5.0,
-          "boeen_kmh": 11.9,
+          "wind_kmh": 4.9,
+          "boeen_kmh": 11.2,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
           "max": 3.4,
-          "min": 0.4,
+          "min": 0.2,
           "regen_prozent": 3,
           "regen_mm": 0.0,
-          "wind_kmh": 3.8,
-          "boeen_kmh": 10.1,
-          "sonne_std": 0.1,
+          "wind_kmh": 3.9,
+          "boeen_kmh": 10.8,
+          "sonne_std": 0.0,
           "text": "Nebel"
         }
       ],
@@ -6985,37 +6985,37 @@
         },
         {
           "zeit": "18:00",
-          "temp": 4.4,
+          "temp": 4.0,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
         {
           "zeit": "19:00",
-          "temp": 4.7,
+          "temp": 4.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 4.0,
+          "temp": 3.7,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 4.4,
+          "temp": 4.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 5.0,
+          "temp": 4.7,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "23:00",
-          "temp": 5.0,
+          "temp": 4.9,
           "regen_mm": 0.0,
           "regen_prozent": 3
         }
@@ -7034,24 +7034,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 6.0,
+          "max": 5.7,
           "min": 3.4,
           "regen_prozent": 35,
           "regen_mm": 0.0,
-          "wind_kmh": 5.0,
-          "boeen_kmh": 11.9,
+          "wind_kmh": 4.9,
+          "boeen_kmh": 11.2,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
           "max": 3.4,
-          "min": 0.4,
+          "min": 0.2,
           "regen_prozent": 3,
           "regen_mm": 0.0,
-          "wind_kmh": 3.8,
-          "boeen_kmh": 10.1,
-          "sonne_std": 0.1,
+          "wind_kmh": 3.9,
+          "boeen_kmh": 10.8,
+          "sonne_std": 0.0,
           "text": "Nebel"
         }
       ],
@@ -7075,10 +7075,10 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.7,
-          "min": 2.9,
+          "max": 4.9,
+          "min": 3.2,
           "regen_prozent": 58,
-          "regen_mm": 4.63,
+          "regen_mm": 4.42,
           "wind_kmh": 7.0,
           "boeen_kmh": 13.3,
           "sonne_std": 0.0,
@@ -7090,9 +7090,9 @@
           "min": 4.0,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 8.1,
-          "boeen_kmh": 16.6,
-          "sonne_std": 1.4,
+          "wind_kmh": 8.0,
+          "boeen_kmh": 16.1,
+          "sonne_std": 1.3,
           "text": "bedeckt"
         }
       ],
@@ -7207,7 +7207,7 @@
         },
         {
           "zeit": "18:00",
-          "temp": 4.3,
+          "temp": 4.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -7219,13 +7219,13 @@
         },
         {
           "zeit": "20:00",
-          "temp": 3.8,
+          "temp": 3.7,
           "regen_mm": 0.0,
           "regen_prozent": 10
         },
         {
           "zeit": "21:00",
-          "temp": 3.5,
+          "temp": 3.4,
           "regen_mm": 0.0,
           "regen_prozent": 8
         },
@@ -7237,7 +7237,7 @@
         },
         {
           "zeit": "23:00",
-          "temp": 2.8,
+          "temp": 3.1,
           "regen_mm": 0.0,
           "regen_prozent": 10
         }
@@ -7256,10 +7256,10 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.7,
-          "min": 2.9,
+          "max": 4.9,
+          "min": 3.2,
           "regen_prozent": 58,
-          "regen_mm": 4.63,
+          "regen_mm": 4.42,
           "wind_kmh": 7.0,
           "boeen_kmh": 13.3,
           "sonne_std": 0.0,
@@ -7271,9 +7271,9 @@
           "min": 4.0,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 8.1,
-          "boeen_kmh": 16.6,
-          "sonne_std": 1.4,
+          "wind_kmh": 8.0,
+          "boeen_kmh": 16.1,
+          "sonne_std": 1.3,
           "text": "bedeckt"
         }
       ],
@@ -7300,20 +7300,20 @@
           "max": 5.0,
           "min": 3.9,
           "regen_prozent": 53,
-          "regen_mm": 4.92,
-          "wind_kmh": 2.4,
-          "boeen_kmh": 6.5,
+          "regen_mm": 5.2,
+          "wind_kmh": 2.3,
+          "boeen_kmh": 8.3,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.3,
+          "max": 7.4,
           "min": 4.9,
           "regen_prozent": 3,
           "regen_mm": 0.1,
-          "wind_kmh": 5.0,
-          "boeen_kmh": 13.0,
+          "wind_kmh": 4.9,
+          "boeen_kmh": 12.6,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         }
@@ -7429,25 +7429,25 @@
         },
         {
           "zeit": "18:00",
-          "temp": 4.4,
+          "temp": 4.2,
           "regen_mm": 0.0,
           "regen_prozent": 5
         },
         {
           "zeit": "19:00",
-          "temp": 4.4,
+          "temp": 4.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 4.2,
+          "temp": 4.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 4.2,
+          "temp": 4.1,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
@@ -7459,7 +7459,7 @@
         },
         {
           "zeit": "23:00",
-          "temp": 4.0,
+          "temp": 4.1,
           "regen_mm": 0.0,
           "regen_prozent": 10
         }
@@ -7481,20 +7481,20 @@
           "max": 5.0,
           "min": 3.9,
           "regen_prozent": 53,
-          "regen_mm": 4.92,
-          "wind_kmh": 2.4,
-          "boeen_kmh": 6.5,
+          "regen_mm": 5.2,
+          "wind_kmh": 2.3,
+          "boeen_kmh": 8.3,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.3,
+          "max": 7.4,
           "min": 4.9,
           "regen_prozent": 3,
           "regen_mm": 0.1,
-          "wind_kmh": 5.0,
-          "boeen_kmh": 13.0,
+          "wind_kmh": 4.9,
+          "boeen_kmh": 12.6,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         }
@@ -7520,22 +7520,22 @@
         {
           "datum": "2026-12-03",
           "max": 4.7,
-          "min": 3.6,
+          "min": 3.7,
           "regen_prozent": 58,
-          "regen_mm": 3.93,
-          "wind_kmh": 3.5,
+          "regen_mm": 4.23,
+          "wind_kmh": 3.7,
           "boeen_kmh": 9.7,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 6.8,
+          "max": 6.9,
           "min": 4.5,
           "regen_prozent": 3,
           "regen_mm": 0.1,
-          "wind_kmh": 6.0,
-          "boeen_kmh": 14.8,
+          "wind_kmh": 5.7,
+          "boeen_kmh": 14.4,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         }
@@ -7651,37 +7651,37 @@
         },
         {
           "zeit": "18:00",
-          "temp": 4.8,
+          "temp": 4.6,
           "regen_mm": 0.0,
           "regen_prozent": 8
         },
         {
           "zeit": "19:00",
-          "temp": 4.6,
+          "temp": 4.5,
           "regen_mm": 0.0,
           "regen_prozent": 5
         },
         {
           "zeit": "20:00",
-          "temp": 4.4,
+          "temp": 4.3,
           "regen_mm": 0.0,
           "regen_prozent": 5
         },
         {
           "zeit": "21:00",
-          "temp": 4.1,
+          "temp": 4.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 3.9,
+          "temp": 4.2,
           "regen_mm": 0.0,
           "regen_prozent": 8
         },
         {
           "zeit": "23:00",
-          "temp": 3.9,
+          "temp": 4.1,
           "regen_mm": 0.0,
           "regen_prozent": 10
         }
@@ -7701,22 +7701,22 @@
         {
           "datum": "2026-12-03",
           "max": 4.7,
-          "min": 3.6,
+          "min": 3.7,
           "regen_prozent": 58,
-          "regen_mm": 3.93,
-          "wind_kmh": 3.5,
+          "regen_mm": 4.23,
+          "wind_kmh": 3.7,
           "boeen_kmh": 9.7,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 6.8,
+          "max": 6.9,
           "min": 4.5,
           "regen_prozent": 3,
           "regen_mm": 0.1,
-          "wind_kmh": 6.0,
-          "boeen_kmh": 14.8,
+          "wind_kmh": 5.7,
+          "boeen_kmh": 14.4,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         }
@@ -7741,10 +7741,10 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.8,
-          "min": 3.5,
+          "max": 4.9,
+          "min": 3.7,
           "regen_prozent": 58,
-          "regen_mm": 4.05,
+          "regen_mm": 4.68,
           "wind_kmh": 6.2,
           "boeen_kmh": 14.4,
           "sonne_std": 0.0,
@@ -7752,12 +7752,12 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 6.8,
+          "max": 6.7,
           "min": 4.0,
           "regen_prozent": 3,
           "regen_mm": 0.0,
-          "wind_kmh": 7.0,
-          "boeen_kmh": 17.6,
+          "wind_kmh": 6.6,
+          "boeen_kmh": 16.4,
           "sonne_std": 1.5,
           "text": "bedeckt"
         }
@@ -7873,19 +7873,19 @@
         },
         {
           "zeit": "18:00",
-          "temp": 4.7,
+          "temp": 4.6,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 4.7,
+          "temp": 4.5,
           "regen_mm": 0.0,
           "regen_prozent": 5
         },
         {
           "zeit": "20:00",
-          "temp": 4.5,
+          "temp": 4.4,
           "regen_mm": 0.0,
           "regen_prozent": 8
         },
@@ -7922,10 +7922,10 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.8,
-          "min": 3.5,
+          "max": 4.9,
+          "min": 3.7,
           "regen_prozent": 58,
-          "regen_mm": 4.05,
+          "regen_mm": 4.68,
           "wind_kmh": 6.2,
           "boeen_kmh": 14.4,
           "sonne_std": 0.0,
@@ -7933,12 +7933,12 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 6.8,
+          "max": 6.7,
           "min": 4.0,
           "regen_prozent": 3,
           "regen_mm": 0.0,
-          "wind_kmh": 7.0,
-          "boeen_kmh": 17.6,
+          "wind_kmh": 6.6,
+          "boeen_kmh": 16.4,
           "sonne_std": 1.5,
           "text": "bedeckt"
         }
@@ -7963,23 +7963,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.6,
-          "min": 3.1,
+          "max": 4.7,
+          "min": 3.2,
           "regen_prozent": 45,
-          "regen_mm": 4.3,
-          "wind_kmh": 4.6,
-          "boeen_kmh": 10.8,
+          "regen_mm": 4.38,
+          "wind_kmh": 4.1,
+          "boeen_kmh": 10.1,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.1,
+          "max": 7.3,
           "min": 4.4,
           "regen_prozent": 0,
           "regen_mm": 0.1,
-          "wind_kmh": 3.7,
-          "boeen_kmh": 9.1,
+          "wind_kmh": 4.2,
+          "boeen_kmh": 10.6,
           "sonne_std": 1.3,
           "text": "leichter Regen"
         }
@@ -8095,13 +8095,13 @@
         },
         {
           "zeit": "18:00",
-          "temp": 4.6,
+          "temp": 4.5,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 4.4,
+          "temp": 4.3,
           "regen_mm": 0.0,
           "regen_prozent": 13
         },
@@ -8113,19 +8113,19 @@
         },
         {
           "zeit": "21:00",
-          "temp": 3.7,
+          "temp": 3.8,
           "regen_mm": 0.0,
           "regen_prozent": 5
         },
         {
           "zeit": "22:00",
-          "temp": 3.5,
+          "temp": 3.6,
           "regen_mm": 0.0,
           "regen_prozent": 5
         },
         {
           "zeit": "23:00",
-          "temp": 3.4,
+          "temp": 3.5,
           "regen_mm": 0.0,
           "regen_prozent": 5
         }
@@ -8144,23 +8144,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 4.6,
-          "min": 3.1,
+          "max": 4.7,
+          "min": 3.2,
           "regen_prozent": 45,
-          "regen_mm": 4.3,
-          "wind_kmh": 4.6,
-          "boeen_kmh": 10.8,
+          "regen_mm": 4.38,
+          "wind_kmh": 4.1,
+          "boeen_kmh": 10.1,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.1,
+          "max": 7.3,
           "min": 4.4,
           "regen_prozent": 0,
           "regen_mm": 0.1,
-          "wind_kmh": 3.7,
-          "boeen_kmh": 9.1,
+          "wind_kmh": 4.2,
+          "boeen_kmh": 10.6,
           "sonne_std": 1.3,
           "text": "leichter Regen"
         }
@@ -8174,7 +8174,7 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 6.6,
+          "max": 6.5,
           "min": 2.5,
           "regen_prozent": 18,
           "regen_mm": 0.2,
@@ -8186,23 +8186,23 @@
         {
           "datum": "2026-12-03",
           "max": 7.4,
-          "min": 6.0,
+          "min": 5.9,
           "regen_prozent": 61,
-          "regen_mm": 3.2,
+          "regen_mm": 5.3,
           "wind_kmh": 10.1,
-          "boeen_kmh": 19.4,
+          "boeen_kmh": 19.1,
           "sonne_std": 0.0,
           "text": "Nieselregen"
         },
         {
           "datum": "2026-12-04",
-          "max": 9.5,
-          "min": 5.2,
+          "max": 9.3,
+          "min": 6.5,
           "regen_prozent": 8,
-          "regen_mm": 0.3,
-          "wind_kmh": 8.3,
-          "boeen_kmh": 15.5,
-          "sonne_std": 5.7,
+          "regen_mm": 4.2,
+          "wind_kmh": 9.0,
+          "boeen_kmh": 18.0,
+          "sonne_std": 3.9,
           "text": "Nieselregen"
         }
       ],
@@ -8305,7 +8305,7 @@
         },
         {
           "zeit": "16:00",
-          "temp": 6.6,
+          "temp": 6.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -8317,37 +8317,37 @@
         },
         {
           "zeit": "18:00",
-          "temp": 6.0,
+          "temp": 6.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 5.7,
+          "temp": 5.8,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 5.7,
+          "temp": 5.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 5.8,
+          "temp": 5.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 5.8,
+          "temp": 6.0,
           "regen_mm": 0.0,
           "regen_prozent": 2
         },
         {
           "zeit": "23:00",
-          "temp": 5.9,
+          "temp": 6.0,
           "regen_mm": 0.0,
           "regen_prozent": 7
         }
@@ -8355,7 +8355,7 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 6.6,
+          "max": 6.5,
           "min": 2.5,
           "regen_prozent": 18,
           "regen_mm": 0.2,
@@ -8367,23 +8367,23 @@
         {
           "datum": "2026-12-03",
           "max": 7.4,
-          "min": 6.0,
+          "min": 5.9,
           "regen_prozent": 61,
-          "regen_mm": 3.2,
+          "regen_mm": 5.3,
           "wind_kmh": 10.1,
-          "boeen_kmh": 19.4,
+          "boeen_kmh": 19.1,
           "sonne_std": 0.0,
           "text": "Nieselregen"
         },
         {
           "datum": "2026-12-04",
-          "max": 9.5,
-          "min": 5.2,
+          "max": 9.3,
+          "min": 6.5,
           "regen_prozent": 8,
-          "regen_mm": 0.3,
-          "wind_kmh": 8.3,
-          "boeen_kmh": 15.5,
-          "sonne_std": 5.7,
+          "regen_mm": 4.2,
+          "wind_kmh": 9.0,
+          "boeen_kmh": 18.0,
+          "sonne_std": 3.9,
           "text": "Nieselregen"
         }
       ],
@@ -8457,15 +8457,15 @@
           "max": 3.9,
           "min": 2.3,
           "regen_prozent": 45,
-          "regen_mm": 5.63,
-          "wind_kmh": 3.8,
-          "boeen_kmh": 7.6,
+          "regen_mm": 5.85,
+          "wind_kmh": 4.7,
+          "boeen_kmh": 9.0,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 6.8,
+          "max": 6.7,
           "min": 3.9,
           "regen_prozent": 3,
           "regen_mm": 0.1,
@@ -8592,31 +8592,31 @@
         },
         {
           "zeit": "19:00",
-          "temp": 3.2,
+          "temp": 3.1,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
         {
           "zeit": "20:00",
-          "temp": 2.9,
+          "temp": 3.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 2.8,
+          "temp": 2.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 2.8,
+          "temp": 2.9,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
         {
           "zeit": "23:00",
-          "temp": 2.7,
+          "temp": 3.0,
           "regen_mm": 0.0,
           "regen_prozent": 5
         }
@@ -8676,7 +8676,7 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 2.6,
+          "max": 2.4,
           "min": 1.0,
           "regen_prozent": 8,
           "regen_mm": 0.0,
@@ -8688,9 +8688,9 @@
         {
           "datum": "2026-12-03",
           "max": 4.2,
-          "min": 1.7,
+          "min": 1.5,
           "regen_prozent": 53,
-          "regen_mm": 4.77,
+          "regen_mm": 5.9,
           "wind_kmh": 5.2,
           "boeen_kmh": 23.8,
           "sonne_std": 0.0,
@@ -8825,19 +8825,19 @@
         },
         {
           "zeit": "19:00",
-          "temp": 2.1,
+          "temp": 2.0,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
         {
           "zeit": "20:00",
-          "temp": 2.2,
+          "temp": 2.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 2.1,
+          "temp": 2.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -8849,7 +8849,7 @@
         },
         {
           "zeit": "23:00",
-          "temp": 2.3,
+          "temp": 2.1,
           "regen_mm": 0.0,
           "regen_prozent": 8
         }
@@ -8921,22 +8921,22 @@
         {
           "datum": "2026-12-03",
           "max": 4.7,
-          "min": 2.5,
+          "min": 2.3,
           "regen_prozent": 48,
-          "regen_mm": 4.95,
+          "regen_mm": 5.4,
           "wind_kmh": 4.3,
-          "boeen_kmh": 9.4,
+          "boeen_kmh": 9.7,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 6.8,
+          "max": 6.7,
           "min": 4.7,
           "regen_prozent": 3,
           "regen_mm": 0.1,
-          "wind_kmh": 6.0,
-          "boeen_kmh": 21.2,
+          "wind_kmh": 5.7,
+          "boeen_kmh": 22.7,
           "sonne_std": 0.4,
           "text": "leichter Regen"
         }
@@ -9052,7 +9052,7 @@
         },
         {
           "zeit": "18:00",
-          "temp": 3.2,
+          "temp": 3.1,
           "regen_mm": 0.0,
           "regen_prozent": 8
         },
@@ -9064,19 +9064,19 @@
         },
         {
           "zeit": "20:00",
-          "temp": 3.0,
+          "temp": 3.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 3.0,
+          "temp": 3.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 3.0,
+          "temp": 3.1,
           "regen_mm": 0.0,
           "regen_prozent": 5
         },
@@ -9095,10 +9095,10 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 8.8,
+          "max": 9.0,
           "min": 6.0,
           "regen_prozent": 93,
-          "regen_mm": 0.9,
+          "regen_mm": 1.0,
           "wind_kmh": 31.0,
           "boeen_kmh": 50.4,
           "sonne_std": 1.6,
@@ -9106,24 +9106,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 8.6,
-          "min": 7.1,
+          "max": 8.2,
+          "min": 7.5,
           "regen_prozent": 77,
-          "regen_mm": 6.5,
+          "regen_mm": 5.2,
           "wind_kmh": 16.2,
-          "boeen_kmh": 28.1,
+          "boeen_kmh": 27.4,
           "sonne_std": 0.0,
           "text": "Nieselregen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.3,
+          "max": 7.5,
           "min": 5.5,
           "regen_prozent": 2,
-          "regen_mm": 1.0,
-          "wind_kmh": 11.2,
-          "boeen_kmh": 20.2,
-          "sonne_std": 0.0,
+          "regen_mm": 1.2,
+          "wind_kmh": 11.5,
+          "boeen_kmh": 22.7,
+          "sonne_std": 0.6,
           "text": "Nieselregen"
         }
       ],
@@ -9226,49 +9226,49 @@
         },
         {
           "zeit": "16:00",
-          "temp": 8.8,
+          "temp": 9.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "17:00",
-          "temp": 8.7,
+          "temp": 8.9,
           "regen_mm": 0.0,
           "regen_prozent": 1
         },
         {
           "zeit": "18:00",
-          "temp": 8.6,
+          "temp": 8.7,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
         {
           "zeit": "19:00",
-          "temp": 8.4,
+          "temp": 8.5,
           "regen_mm": 0.0,
           "regen_prozent": 6
         },
         {
           "zeit": "20:00",
-          "temp": 8.3,
+          "temp": 8.5,
           "regen_mm": 0.0,
           "regen_prozent": 10
         },
         {
           "zeit": "21:00",
-          "temp": 8.3,
+          "temp": 8.5,
           "regen_mm": 0.0,
           "regen_prozent": 16
         },
         {
           "zeit": "22:00",
-          "temp": 8.2,
-          "regen_mm": 0.0,
+          "temp": 8.4,
+          "regen_mm": 0.1,
           "regen_prozent": 25
         },
         {
           "zeit": "23:00",
-          "temp": 8.1,
+          "temp": 8.3,
           "regen_mm": 0.1,
           "regen_prozent": 42
         }
@@ -9276,10 +9276,10 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 8.8,
+          "max": 9.0,
           "min": 6.0,
           "regen_prozent": 93,
-          "regen_mm": 0.9,
+          "regen_mm": 1.0,
           "wind_kmh": 31.0,
           "boeen_kmh": 50.4,
           "sonne_std": 1.6,
@@ -9287,24 +9287,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 8.6,
-          "min": 7.1,
+          "max": 8.2,
+          "min": 7.5,
           "regen_prozent": 77,
-          "regen_mm": 6.5,
+          "regen_mm": 5.2,
           "wind_kmh": 16.2,
-          "boeen_kmh": 28.1,
+          "boeen_kmh": 27.4,
           "sonne_std": 0.0,
           "text": "Nieselregen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.3,
+          "max": 7.5,
           "min": 5.5,
           "regen_prozent": 2,
-          "regen_mm": 1.0,
-          "wind_kmh": 11.2,
-          "boeen_kmh": 20.2,
-          "sonne_std": 0.0,
+          "regen_mm": 1.2,
+          "wind_kmh": 11.5,
+          "boeen_kmh": 22.7,
+          "sonne_std": 0.6,
           "text": "Nieselregen"
         }
       ],
@@ -9317,10 +9317,10 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 8.4,
+          "max": 8.7,
           "min": 6.0,
           "regen_prozent": 87,
-          "regen_mm": 0.5,
+          "regen_mm": 0.3,
           "wind_kmh": 29.9,
           "boeen_kmh": 49.0,
           "sonne_std": 0.8,
@@ -9328,24 +9328,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 7.8,
-          "min": 5.4,
+          "max": 8.1,
+          "min": 6.7,
           "regen_prozent": 53,
-          "regen_mm": 5.8,
-          "wind_kmh": 15.8,
-          "boeen_kmh": 25.9,
+          "regen_mm": 10.0,
+          "wind_kmh": 14.4,
+          "boeen_kmh": 24.5,
           "sonne_std": 0.0,
-          "text": "Nieselregen"
+          "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.0,
-          "min": 5.6,
+          "max": 7.6,
+          "min": 4.7,
           "regen_prozent": 4,
-          "regen_mm": 1.0,
-          "wind_kmh": 9.4,
-          "boeen_kmh": 16.2,
-          "sonne_std": 0.2,
+          "regen_mm": 1.8,
+          "wind_kmh": 10.8,
+          "boeen_kmh": 18.0,
+          "sonne_std": 0.0,
           "text": "Nieselregen"
         }
       ],
@@ -9448,60 +9448,60 @@
         },
         {
           "zeit": "16:00",
-          "temp": 8.4,
+          "temp": 8.7,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "17:00",
-          "temp": 8.4,
+          "temp": 8.6,
           "regen_mm": 0.0,
           "regen_prozent": 2
         },
         {
           "zeit": "18:00",
-          "temp": 8.2,
+          "temp": 8.5,
           "regen_mm": 0.0,
           "regen_prozent": 4
         },
         {
           "zeit": "19:00",
-          "temp": 8.2,
+          "temp": 8.4,
           "regen_mm": 0.0,
           "regen_prozent": 8
         },
         {
           "zeit": "20:00",
-          "temp": 8.2,
+          "temp": 8.5,
           "regen_mm": 0.0,
           "regen_prozent": 13
         },
         {
           "zeit": "21:00",
-          "temp": 8.2,
+          "temp": 8.5,
           "regen_mm": 0.0,
           "regen_prozent": 19
         },
         {
           "zeit": "22:00",
-          "temp": 8.1,
-          "regen_mm": 0.1,
+          "temp": 8.5,
+          "regen_mm": 0.0,
           "regen_prozent": 25
         },
         {
           "zeit": "23:00",
-          "temp": 8.0,
-          "regen_mm": 0.1,
+          "temp": 8.3,
+          "regen_mm": 0.0,
           "regen_prozent": 32
         }
       ],
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 8.4,
+          "max": 8.7,
           "min": 6.0,
           "regen_prozent": 87,
-          "regen_mm": 0.5,
+          "regen_mm": 0.3,
           "wind_kmh": 29.9,
           "boeen_kmh": 49.0,
           "sonne_std": 0.8,
@@ -9509,24 +9509,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 7.8,
-          "min": 5.4,
+          "max": 8.1,
+          "min": 6.7,
           "regen_prozent": 53,
-          "regen_mm": 5.8,
-          "wind_kmh": 15.8,
-          "boeen_kmh": 25.9,
+          "regen_mm": 10.0,
+          "wind_kmh": 14.4,
+          "boeen_kmh": 24.5,
           "sonne_std": 0.0,
-          "text": "Nieselregen"
+          "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.0,
-          "min": 5.6,
+          "max": 7.6,
+          "min": 4.7,
           "regen_prozent": 4,
-          "regen_mm": 1.0,
-          "wind_kmh": 9.4,
-          "boeen_kmh": 16.2,
-          "sonne_std": 0.2,
+          "regen_mm": 1.8,
+          "wind_kmh": 10.8,
+          "boeen_kmh": 18.0,
+          "sonne_std": 0.0,
           "text": "Nieselregen"
         }
       ],
@@ -9539,10 +9539,10 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 8.5,
+          "max": 8.7,
           "min": 5.6,
           "regen_prozent": 93,
-          "regen_mm": 0.8,
+          "regen_mm": 0.9,
           "wind_kmh": 27.4,
           "boeen_kmh": 46.4,
           "sonne_std": 2.1,
@@ -9550,24 +9550,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 8.5,
-          "min": 6.7,
+          "max": 7.6,
+          "min": 7.0,
           "regen_prozent": 77,
-          "regen_mm": 6.0,
-          "wind_kmh": 16.2,
-          "boeen_kmh": 27.7,
+          "regen_mm": 4.9,
+          "wind_kmh": 15.8,
+          "boeen_kmh": 26.6,
           "sonne_std": 0.0,
-          "text": "leichter Regen"
+          "text": "Nieselregen"
         },
         {
           "datum": "2026-12-04",
-          "max": 6.8,
-          "min": 5.1,
+          "max": 7.0,
+          "min": 5.3,
           "regen_prozent": 2,
-          "regen_mm": 1.1,
-          "wind_kmh": 11.2,
-          "boeen_kmh": 19.1,
-          "sonne_std": 0.0,
+          "regen_mm": 1.9,
+          "wind_kmh": 11.9,
+          "boeen_kmh": 21.2,
+          "sonne_std": 0.3,
           "text": "Nieselregen"
         }
       ],
@@ -9670,13 +9670,13 @@
         },
         {
           "zeit": "16:00",
-          "temp": 8.5,
+          "temp": 8.7,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "17:00",
-          "temp": 8.4,
+          "temp": 8.5,
           "regen_mm": 0.0,
           "regen_prozent": 1
         },
@@ -9688,31 +9688,31 @@
         },
         {
           "zeit": "19:00",
-          "temp": 8.1,
+          "temp": 8.2,
           "regen_mm": 0.0,
           "regen_prozent": 6
         },
         {
           "zeit": "20:00",
-          "temp": 8.0,
+          "temp": 8.1,
           "regen_mm": 0.0,
           "regen_prozent": 10
         },
         {
           "zeit": "21:00",
-          "temp": 7.9,
+          "temp": 8.0,
           "regen_mm": 0.0,
           "regen_prozent": 16
         },
         {
           "zeit": "22:00",
-          "temp": 7.7,
-          "regen_mm": 0.0,
+          "temp": 7.9,
+          "regen_mm": 0.1,
           "regen_prozent": 25
         },
         {
           "zeit": "23:00",
-          "temp": 7.6,
+          "temp": 7.8,
           "regen_mm": 0.0,
           "regen_prozent": 42
         }
@@ -9720,10 +9720,10 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 8.5,
+          "max": 8.7,
           "min": 5.6,
           "regen_prozent": 93,
-          "regen_mm": 0.8,
+          "regen_mm": 0.9,
           "wind_kmh": 27.4,
           "boeen_kmh": 46.4,
           "sonne_std": 2.1,
@@ -9731,24 +9731,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 8.5,
-          "min": 6.7,
+          "max": 7.6,
+          "min": 7.0,
           "regen_prozent": 77,
-          "regen_mm": 6.0,
-          "wind_kmh": 16.2,
-          "boeen_kmh": 27.7,
+          "regen_mm": 4.9,
+          "wind_kmh": 15.8,
+          "boeen_kmh": 26.6,
           "sonne_std": 0.0,
-          "text": "leichter Regen"
+          "text": "Nieselregen"
         },
         {
           "datum": "2026-12-04",
-          "max": 6.8,
-          "min": 5.1,
+          "max": 7.0,
+          "min": 5.3,
           "regen_prozent": 2,
-          "regen_mm": 1.1,
-          "wind_kmh": 11.2,
-          "boeen_kmh": 19.1,
-          "sonne_std": 0.0,
+          "regen_mm": 1.9,
+          "wind_kmh": 11.9,
+          "boeen_kmh": 21.2,
+          "sonne_std": 0.3,
           "text": "Nieselregen"
         }
       ],
@@ -9808,10 +9808,10 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 8.4,
+          "max": 8.7,
           "min": 5.9,
           "regen_prozent": 93,
-          "regen_mm": 0.9,
+          "regen_mm": 0.7,
           "wind_kmh": 28.8,
           "boeen_kmh": 46.8,
           "sonne_std": 1.4,
@@ -9819,24 +9819,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 7.9,
-          "min": 6.6,
+          "max": 8.0,
+          "min": 7.0,
           "regen_prozent": 77,
-          "regen_mm": 6.2,
-          "wind_kmh": 16.9,
-          "boeen_kmh": 27.4,
+          "regen_mm": 6.9,
+          "wind_kmh": 16.2,
+          "boeen_kmh": 26.6,
           "sonne_std": 0.0,
           "text": "Nieselregen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.0,
+          "max": 7.4,
           "min": 5.5,
           "regen_prozent": 2,
-          "regen_mm": 0.9,
-          "wind_kmh": 13.0,
-          "boeen_kmh": 21.2,
-          "sonne_std": 0.1,
+          "regen_mm": 1.3,
+          "wind_kmh": 12.6,
+          "boeen_kmh": 21.6,
+          "sonne_std": 0.3,
           "text": "Nieselregen"
         }
       ],
@@ -9939,50 +9939,50 @@
         },
         {
           "zeit": "16:00",
-          "temp": 8.3,
+          "temp": 8.7,
           "regen_mm": 0.1,
           "regen_prozent": 0
         },
         {
           "zeit": "17:00",
-          "temp": 8.3,
+          "temp": 8.5,
           "regen_mm": 0.0,
           "regen_prozent": 1
         },
         {
           "zeit": "18:00",
-          "temp": 8.2,
+          "temp": 8.4,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
         {
           "zeit": "19:00",
-          "temp": 8.1,
+          "temp": 8.3,
           "regen_mm": 0.0,
           "regen_prozent": 6
         },
         {
           "zeit": "20:00",
-          "temp": 8.1,
+          "temp": 8.3,
           "regen_mm": 0.0,
           "regen_prozent": 10
         },
         {
           "zeit": "21:00",
-          "temp": 8.0,
+          "temp": 8.3,
           "regen_mm": 0.0,
           "regen_prozent": 16
         },
         {
           "zeit": "22:00",
-          "temp": 8.0,
+          "temp": 8.2,
           "regen_mm": 0.1,
           "regen_prozent": 25
         },
         {
           "zeit": "23:00",
-          "temp": 7.8,
-          "regen_mm": 0.2,
+          "temp": 8.1,
+          "regen_mm": 0.0,
           "regen_prozent": 42
         }
       ]
@@ -9994,7 +9994,7 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 8.5,
+          "max": 8.8,
           "min": 5.9,
           "regen_prozent": 80,
           "regen_mm": 0.6,
@@ -10005,23 +10005,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 8.4,
-          "min": 6.7,
+          "max": 8.0,
+          "min": 7.1,
           "regen_prozent": 48,
-          "regen_mm": 6.1,
-          "wind_kmh": 16.6,
-          "boeen_kmh": 28.4,
+          "regen_mm": 10.0,
+          "wind_kmh": 15.8,
+          "boeen_kmh": 27.7,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.0,
-          "min": 5.5,
+          "max": 8.0,
+          "min": 5.0,
           "regen_prozent": 2,
-          "regen_mm": 1.1,
-          "wind_kmh": 10.4,
-          "boeen_kmh": 19.4,
+          "regen_mm": 2.1,
+          "wind_kmh": 9.7,
+          "boeen_kmh": 18.7,
           "sonne_std": 0.0,
           "text": "Nieselregen"
         }
@@ -10125,49 +10125,49 @@
         },
         {
           "zeit": "16:00",
-          "temp": 8.5,
+          "temp": 8.8,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "17:00",
-          "temp": 8.4,
+          "temp": 8.6,
           "regen_mm": 0.0,
           "regen_prozent": 1
         },
         {
           "zeit": "18:00",
-          "temp": 8.2,
+          "temp": 8.5,
           "regen_mm": 0.0,
           "regen_prozent": 1
         },
         {
           "zeit": "19:00",
-          "temp": 8.1,
+          "temp": 8.4,
           "regen_mm": 0.0,
           "regen_prozent": 4
         },
         {
           "zeit": "20:00",
-          "temp": 8.0,
+          "temp": 8.3,
           "regen_mm": 0.0,
           "regen_prozent": 9
         },
         {
           "zeit": "21:00",
-          "temp": 8.0,
+          "temp": 8.3,
           "regen_mm": 0.0,
           "regen_prozent": 15
         },
         {
           "zeit": "22:00",
-          "temp": 7.9,
+          "temp": 8.2,
           "regen_mm": 0.0,
           "regen_prozent": 22
         },
         {
           "zeit": "23:00",
-          "temp": 7.9,
+          "temp": 8.1,
           "regen_mm": 0.0,
           "regen_prozent": 29
         }
@@ -10175,7 +10175,7 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 8.5,
+          "max": 8.8,
           "min": 5.9,
           "regen_prozent": 80,
           "regen_mm": 0.6,
@@ -10186,23 +10186,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 8.4,
-          "min": 6.7,
+          "max": 8.0,
+          "min": 7.1,
           "regen_prozent": 48,
-          "regen_mm": 6.1,
-          "wind_kmh": 16.6,
-          "boeen_kmh": 28.4,
+          "regen_mm": 10.0,
+          "wind_kmh": 15.8,
+          "boeen_kmh": 27.7,
           "sonne_std": 0.0,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 7.0,
-          "min": 5.5,
+          "max": 8.0,
+          "min": 5.0,
           "regen_prozent": 2,
-          "regen_mm": 1.1,
-          "wind_kmh": 10.4,
-          "boeen_kmh": 19.4,
+          "regen_mm": 2.1,
+          "wind_kmh": 9.7,
+          "boeen_kmh": 18.7,
           "sonne_std": 0.0,
           "text": "Nieselregen"
         }
@@ -10217,7 +10217,7 @@
         {
           "datum": "2026-12-02",
           "max": 1.2,
-          "min": -2.6,
+          "min": -2.2,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 6.1,
@@ -10227,24 +10227,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 2.1,
+          "max": 2.6,
           "min": -4.7,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 3.9,
-          "boeen_kmh": 7.2,
-          "sonne_std": 6.3,
+          "wind_kmh": 4.4,
+          "boeen_kmh": 8.6,
+          "sonne_std": 6.1,
           "text": "Nebel"
         },
         {
           "datum": "2026-12-04",
-          "max": -2.0,
+          "max": -2.9,
           "min": -6.2,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 4.0,
-          "boeen_kmh": 11.7,
-          "sonne_std": 1.3,
+          "wind_kmh": 4.4,
+          "boeen_kmh": 13.3,
+          "sonne_std": 1.2,
           "text": "Nebel"
         }
       ],
@@ -10359,37 +10359,37 @@
         },
         {
           "zeit": "18:00",
-          "temp": -1.5,
+          "temp": -1.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": -1.7,
+          "temp": -1.5,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": -1.6,
+          "temp": -1.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": -1.9,
+          "temp": -1.5,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": -2.2,
+          "temp": -1.7,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "23:00",
-          "temp": -2.4,
+          "temp": -2.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         }
@@ -10398,7 +10398,7 @@
         {
           "datum": "2026-12-02",
           "max": 1.2,
-          "min": -2.6,
+          "min": -2.2,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 6.1,
@@ -10408,24 +10408,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 2.1,
+          "max": 2.6,
           "min": -4.7,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 3.9,
-          "boeen_kmh": 7.2,
-          "sonne_std": 6.3,
+          "wind_kmh": 4.4,
+          "boeen_kmh": 8.6,
+          "sonne_std": 6.1,
           "text": "Nebel"
         },
         {
           "datum": "2026-12-04",
-          "max": -2.0,
+          "max": -2.9,
           "min": -6.2,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 4.0,
-          "boeen_kmh": 11.7,
-          "sonne_std": 1.3,
+          "wind_kmh": 4.4,
+          "boeen_kmh": 13.3,
+          "sonne_std": 1.2,
           "text": "Nebel"
         }
       ],
@@ -10439,7 +10439,7 @@
         {
           "datum": "2026-12-02",
           "max": 2.4,
-          "min": -1.0,
+          "min": -0.8,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 7.0,
@@ -10449,24 +10449,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 0.9,
+          "max": 1.3,
           "min": -2.8,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 3.6,
-          "boeen_kmh": 9.4,
-          "sonne_std": 2.0,
+          "wind_kmh": 4.0,
+          "boeen_kmh": 10.1,
+          "sonne_std": 2.5,
           "text": "Schneegriesel"
         },
         {
           "datum": "2026-12-04",
-          "max": -0.3,
+          "max": -0.9,
           "min": -3.9,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 4.6,
+          "wind_kmh": 4.5,
           "boeen_kmh": 10.8,
-          "sonne_std": 0.7,
+          "sonne_std": 0.6,
           "text": "Nebel"
         }
       ],
@@ -10581,37 +10581,37 @@
         },
         {
           "zeit": "18:00",
-          "temp": -0.2,
+          "temp": -0.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": -0.4,
+          "temp": -0.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": -1.0,
+          "temp": -0.7,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": -0.8,
+          "temp": -0.7,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": -0.8,
+          "temp": -0.6,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "23:00",
-          "temp": -0.9,
+          "temp": -0.7,
           "regen_mm": 0.0,
           "regen_prozent": 0
         }
@@ -10620,7 +10620,7 @@
         {
           "datum": "2026-12-02",
           "max": 2.4,
-          "min": -1.0,
+          "min": -0.8,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 7.0,
@@ -10630,24 +10630,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 0.9,
+          "max": 1.3,
           "min": -2.8,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 3.6,
-          "boeen_kmh": 9.4,
-          "sonne_std": 2.0,
+          "wind_kmh": 4.0,
+          "boeen_kmh": 10.1,
+          "sonne_std": 2.5,
           "text": "Schneegriesel"
         },
         {
           "datum": "2026-12-04",
-          "max": -0.3,
+          "max": -0.9,
           "min": -3.9,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 4.6,
+          "wind_kmh": 4.5,
           "boeen_kmh": 10.8,
-          "sonne_std": 0.7,
+          "sonne_std": 0.6,
           "text": "Nebel"
         }
       ],
@@ -10674,20 +10674,20 @@
           "max": 6.9,
           "min": 1.0,
           "regen_prozent": 33,
-          "regen_mm": 0.1,
-          "wind_kmh": 9.6,
-          "boeen_kmh": 19.4,
-          "sonne_std": 4.4,
+          "regen_mm": 0.3,
+          "wind_kmh": 10.0,
+          "boeen_kmh": 20.2,
+          "sonne_std": 4.5,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
           "max": 1.3,
-          "min": -1.9,
+          "min": -1.1,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 6.6,
-          "boeen_kmh": 16.6,
+          "wind_kmh": 6.9,
+          "boeen_kmh": 16.9,
           "sonne_std": 0.0,
           "text": "Nebel"
         }
@@ -10816,7 +10816,7 @@
         {
           "zeit": "20:00",
           "temp": 7.1,
-          "regen_mm": 0.1,
+          "regen_mm": 0.0,
           "regen_prozent": 3
         },
         {
@@ -10828,7 +10828,7 @@
         {
           "zeit": "22:00",
           "temp": 7.0,
-          "regen_mm": 0.0,
+          "regen_mm": 0.1,
           "regen_prozent": 5
         },
         {
@@ -10855,20 +10855,20 @@
           "max": 6.9,
           "min": 1.0,
           "regen_prozent": 33,
-          "regen_mm": 0.1,
-          "wind_kmh": 9.6,
-          "boeen_kmh": 19.4,
-          "sonne_std": 4.4,
+          "regen_mm": 0.3,
+          "wind_kmh": 10.0,
+          "boeen_kmh": 20.2,
+          "sonne_std": 4.5,
           "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
           "max": 1.3,
-          "min": -1.9,
+          "min": -1.1,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 6.6,
-          "boeen_kmh": 16.6,
+          "wind_kmh": 6.9,
+          "boeen_kmh": 16.9,
           "sonne_std": 0.0,
           "text": "Nebel"
         }
@@ -10893,24 +10893,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 5.8,
-          "min": 4.7,
+          "max": 6.0,
+          "min": 4.8,
           "regen_prozent": 69,
-          "regen_mm": 6.8,
-          "wind_kmh": 16.6,
-          "boeen_kmh": 27.7,
+          "regen_mm": 8.5,
+          "wind_kmh": 16.2,
+          "boeen_kmh": 30.2,
           "sonne_std": 0.0,
-          "text": "Nieselregen"
+          "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 4.7,
-          "min": -1.1,
+          "max": 4.8,
+          "min": -0.2,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 14.8,
-          "boeen_kmh": 25.9,
-          "sonne_std": 1.5,
+          "wind_kmh": 14.4,
+          "boeen_kmh": 25.2,
+          "sonne_std": 1.2,
           "text": "Nebel"
         }
       ],
@@ -11013,49 +11013,49 @@
         },
         {
           "zeit": "16:00",
-          "temp": 6.4,
+          "temp": 6.8,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "17:00",
-          "temp": 6.0,
+          "temp": 6.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "18:00",
-          "temp": 6.0,
+          "temp": 6.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 5.9,
+          "temp": 6.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 5.8,
+          "temp": 6.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 6.0,
+          "temp": 6.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 5.9,
+          "temp": 6.2,
           "regen_mm": 0.0,
           "regen_prozent": 2
         },
         {
           "zeit": "23:00",
-          "temp": 5.9,
+          "temp": 6.0,
           "regen_mm": 0.0,
           "regen_prozent": 14
         }
@@ -11074,24 +11074,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 5.8,
-          "min": 4.7,
+          "max": 6.0,
+          "min": 4.8,
           "regen_prozent": 69,
-          "regen_mm": 6.8,
-          "wind_kmh": 16.6,
-          "boeen_kmh": 27.7,
+          "regen_mm": 8.5,
+          "wind_kmh": 16.2,
+          "boeen_kmh": 30.2,
           "sonne_std": 0.0,
-          "text": "Nieselregen"
+          "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
-          "max": 4.7,
-          "min": -1.1,
+          "max": 4.8,
+          "min": -0.2,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 14.8,
-          "boeen_kmh": 25.9,
-          "sonne_std": 1.5,
+          "wind_kmh": 14.4,
+          "boeen_kmh": 25.2,
+          "sonne_std": 1.2,
           "text": "Nebel"
         }
       ],
@@ -11104,24 +11104,24 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 21.3,
+          "max": 21.2,
           "min": 13.6,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 20.5,
+          "wind_kmh": 20.7,
           "boeen_kmh": 37.4,
-          "sonne_std": 2.8,
+          "sonne_std": 3.5,
           "text": "bedeckt"
         },
         {
           "datum": "2026-12-03",
-          "max": 20.3,
+          "max": 20.1,
           "min": 15.4,
-          "regen_prozent": 73,
+          "regen_prozent": 74,
           "regen_mm": 4.7,
-          "wind_kmh": 18.4,
-          "boeen_kmh": 47.9,
-          "sonne_std": 0.8,
+          "wind_kmh": 18.5,
+          "boeen_kmh": 44.3,
+          "sonne_std": 0.9,
           "text": "Regen"
         },
         {
@@ -11130,7 +11130,7 @@
           "min": 11.5,
           "regen_prozent": 2,
           "regen_mm": 0.0,
-          "wind_kmh": 14.5,
+          "wind_kmh": 15.1,
           "boeen_kmh": 29.5,
           "sonne_std": 9.0,
           "text": "bedeckt"
@@ -11241,31 +11241,31 @@
         },
         {
           "zeit": "17:00",
-          "temp": 16.1,
+          "temp": 15.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "18:00",
-          "temp": 18.3,
+          "temp": 17.8,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 18.6,
+          "temp": 18.5,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 19.6,
+          "temp": 19.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 21.2,
+          "temp": 20.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -11285,24 +11285,24 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 21.3,
+          "max": 21.2,
           "min": 13.6,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 20.5,
+          "wind_kmh": 20.7,
           "boeen_kmh": 37.4,
-          "sonne_std": 2.8,
+          "sonne_std": 3.5,
           "text": "bedeckt"
         },
         {
           "datum": "2026-12-03",
-          "max": 20.3,
+          "max": 20.1,
           "min": 15.4,
-          "regen_prozent": 73,
+          "regen_prozent": 74,
           "regen_mm": 4.7,
-          "wind_kmh": 18.4,
-          "boeen_kmh": 47.9,
-          "sonne_std": 0.8,
+          "wind_kmh": 18.5,
+          "boeen_kmh": 44.3,
+          "sonne_std": 0.9,
           "text": "Regen"
         },
         {
@@ -11311,7 +11311,7 @@
           "min": 11.5,
           "regen_prozent": 2,
           "regen_mm": 0.0,
-          "wind_kmh": 14.5,
+          "wind_kmh": 15.1,
           "boeen_kmh": 29.5,
           "sonne_std": 9.0,
           "text": "bedeckt"
@@ -11326,20 +11326,20 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 19.5,
+          "max": 19.3,
           "min": 5.3,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 11.7,
-          "boeen_kmh": 19.1,
-          "sonne_std": 5.1,
+          "wind_kmh": 11.4,
+          "boeen_kmh": 18.0,
+          "sonne_std": 6.0,
           "text": "Nebel"
         },
         {
           "datum": "2026-12-03",
           "max": 20.7,
-          "min": 10.9,
-          "regen_prozent": 67,
+          "min": 10.8,
+          "regen_prozent": 69,
           "regen_mm": 31.6,
           "wind_kmh": 18.9,
           "boeen_kmh": 46.8,
@@ -11348,14 +11348,14 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 27.3,
-          "min": 18.6,
+          "max": 26.6,
+          "min": 17.9,
           "regen_prozent": 74,
-          "regen_mm": 0.7,
+          "regen_mm": 3.23,
           "wind_kmh": 19.8,
           "boeen_kmh": 38.5,
-          "sonne_std": 7.4,
-          "text": "Nieselregen"
+          "sonne_std": 9.0,
+          "text": "Regenschauer"
         }
       ],
       "stunden": [
@@ -11463,43 +11463,43 @@
         },
         {
           "zeit": "17:00",
-          "temp": 10.4,
+          "temp": 11.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "18:00",
-          "temp": 13.9,
+          "temp": 14.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 16.4,
+          "temp": 16.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 18.1,
+          "temp": 17.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 19.2,
+          "temp": 18.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 19.5,
+          "temp": 19.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "23:00",
-          "temp": 19.0,
+          "temp": 18.8,
           "regen_mm": 0.0,
           "regen_prozent": 0
         }
@@ -11507,20 +11507,20 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 19.5,
+          "max": 19.3,
           "min": 5.3,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 11.7,
-          "boeen_kmh": 19.1,
-          "sonne_std": 5.1,
+          "wind_kmh": 11.4,
+          "boeen_kmh": 18.0,
+          "sonne_std": 6.0,
           "text": "Nebel"
         },
         {
           "datum": "2026-12-03",
           "max": 20.7,
-          "min": 10.9,
-          "regen_prozent": 67,
+          "min": 10.8,
+          "regen_prozent": 69,
           "regen_mm": 31.6,
           "wind_kmh": 18.9,
           "boeen_kmh": 46.8,
@@ -11529,14 +11529,14 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 27.3,
-          "min": 18.6,
+          "max": 26.6,
+          "min": 17.9,
           "regen_prozent": 74,
-          "regen_mm": 0.7,
+          "regen_mm": 3.23,
           "wind_kmh": 19.8,
           "boeen_kmh": 38.5,
-          "sonne_std": 7.4,
-          "text": "Nieselregen"
+          "sonne_std": 9.0,
+          "text": "Regenschauer"
         }
       ],
       "quelle_ersatz": "Open-Meteo"
@@ -11548,20 +11548,20 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 18.8,
+          "max": 19.1,
           "min": 6.0,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 13.0,
-          "boeen_kmh": 22.3,
-          "sonne_std": 4.7,
+          "wind_kmh": 12.3,
+          "boeen_kmh": 18.7,
+          "sonne_std": 6.5,
           "text": "bedeckt"
         },
         {
           "datum": "2026-12-03",
           "max": 23.8,
-          "min": 13.1,
-          "regen_prozent": 59,
+          "min": 12.9,
+          "regen_prozent": 62,
           "regen_mm": 0.0,
           "wind_kmh": 15.1,
           "boeen_kmh": 40.3,
@@ -11571,10 +11571,10 @@
         {
           "datum": "2026-12-04",
           "max": 28.4,
-          "min": 20.6,
+          "min": 20.5,
           "regen_prozent": 76,
-          "regen_mm": 1.98,
-          "wind_kmh": 17.6,
+          "regen_mm": 1.65,
+          "wind_kmh": 17.9,
           "boeen_kmh": 32.0,
           "sonne_std": 9.0,
           "text": "Nieselregen"
@@ -11685,37 +11685,37 @@
         },
         {
           "zeit": "17:00",
-          "temp": 14.8,
+          "temp": 15.5,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "18:00",
-          "temp": 16.0,
+          "temp": 17.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 17.2,
+          "temp": 18.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 17.3,
+          "temp": 18.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 18.5,
+          "temp": 19.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 18.8,
+          "temp": 19.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -11729,20 +11729,20 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 18.8,
+          "max": 19.1,
           "min": 6.0,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 13.0,
-          "boeen_kmh": 22.3,
-          "sonne_std": 4.7,
+          "wind_kmh": 12.3,
+          "boeen_kmh": 18.7,
+          "sonne_std": 6.5,
           "text": "bedeckt"
         },
         {
           "datum": "2026-12-03",
           "max": 23.8,
-          "min": 13.1,
-          "regen_prozent": 59,
+          "min": 12.9,
+          "regen_prozent": 62,
           "regen_mm": 0.0,
           "wind_kmh": 15.1,
           "boeen_kmh": 40.3,
@@ -11752,10 +11752,10 @@
         {
           "datum": "2026-12-04",
           "max": 28.4,
-          "min": 20.6,
+          "min": 20.5,
           "regen_prozent": 76,
-          "regen_mm": 1.98,
-          "wind_kmh": 17.6,
+          "regen_mm": 1.65,
+          "wind_kmh": 17.9,
           "boeen_kmh": 32.0,
           "sonne_std": 9.0,
           "text": "Nieselregen"
@@ -11770,20 +11770,20 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 17.8,
+          "max": 17.9,
           "min": 2.0,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 11.5,
-          "boeen_kmh": 17.3,
-          "sonne_std": 8.4,
+          "wind_kmh": 12.4,
+          "boeen_kmh": 17.6,
+          "sonne_std": 8.0,
           "text": "bedeckt"
         },
         {
           "datum": "2026-12-03",
           "max": 15.7,
           "min": 6.1,
-          "regen_prozent": 5,
+          "regen_prozent": 3,
           "regen_mm": 0.0,
           "wind_kmh": 13.5,
           "boeen_kmh": 31.3,
@@ -11792,13 +11792,13 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 20.6,
+          "max": 20.7,
           "min": 12.1,
           "regen_prozent": 86,
-          "regen_mm": 40.5,
-          "wind_kmh": 20.9,
+          "regen_mm": 51.5,
+          "wind_kmh": 22.6,
           "boeen_kmh": 50.8,
-          "sonne_std": 2.1,
+          "sonne_std": 1.4,
           "text": "Regenschauer"
         }
       ],
@@ -11907,31 +11907,31 @@
         },
         {
           "zeit": "17:00",
-          "temp": 13.3,
+          "temp": 14.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "18:00",
-          "temp": 14.8,
+          "temp": 15.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 16.7,
+          "temp": 16.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 17.4,
+          "temp": 17.6,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 17.8,
+          "temp": 17.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -11951,20 +11951,20 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 17.8,
+          "max": 17.9,
           "min": 2.0,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 11.5,
-          "boeen_kmh": 17.3,
-          "sonne_std": 8.4,
+          "wind_kmh": 12.4,
+          "boeen_kmh": 17.6,
+          "sonne_std": 8.0,
           "text": "bedeckt"
         },
         {
           "datum": "2026-12-03",
           "max": 15.7,
           "min": 6.1,
-          "regen_prozent": 5,
+          "regen_prozent": 3,
           "regen_mm": 0.0,
           "wind_kmh": 13.5,
           "boeen_kmh": 31.3,
@@ -11973,13 +11973,13 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 20.6,
+          "max": 20.7,
           "min": 12.1,
           "regen_prozent": 86,
-          "regen_mm": 40.5,
-          "wind_kmh": 20.9,
+          "regen_mm": 51.5,
+          "wind_kmh": 22.6,
           "boeen_kmh": 50.8,
-          "sonne_std": 2.1,
+          "sonne_std": 1.4,
           "text": "Regenschauer"
         }
       ],
@@ -11992,13 +11992,13 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 16.3,
+          "max": 17.2,
           "min": 1.3,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 10.9,
-          "boeen_kmh": 18.0,
-          "sonne_std": 7.4,
+          "wind_kmh": 11.2,
+          "boeen_kmh": 18.4,
+          "sonne_std": 8.0,
           "text": "bedeckt"
         },
         {
@@ -12014,14 +12014,14 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 18.4,
+          "max": 18.5,
           "min": 10.5,
           "regen_prozent": 94,
-          "regen_mm": 38.85,
-          "wind_kmh": 24.2,
+          "regen_mm": 25.9,
+          "wind_kmh": 21.5,
           "boeen_kmh": 58.0,
-          "sonne_std": 1.5,
-          "text": "starke Regenschauer"
+          "sonne_std": 0.4,
+          "text": "Regenschauer"
         }
       ],
       "stunden": [
@@ -12129,43 +12129,43 @@
         },
         {
           "zeit": "17:00",
-          "temp": 10.9,
+          "temp": 12.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "18:00",
-          "temp": 13.3,
+          "temp": 14.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 14.9,
-          "regen_mm": 0.0,
-          "regen_prozent": 0
-        },
-        {
-          "zeit": "20:00",
           "temp": 15.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
+          "zeit": "20:00",
+          "temp": 16.8,
+          "regen_mm": 0.0,
+          "regen_prozent": 0
+        },
+        {
           "zeit": "21:00",
-          "temp": 16.3,
+          "temp": 17.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 16.0,
+          "temp": 16.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "23:00",
-          "temp": 14.7,
+          "temp": 15.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         }
@@ -12173,13 +12173,13 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 16.3,
+          "max": 17.2,
           "min": 1.3,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 10.9,
-          "boeen_kmh": 18.0,
-          "sonne_std": 7.4,
+          "wind_kmh": 11.2,
+          "boeen_kmh": 18.4,
+          "sonne_std": 8.0,
           "text": "bedeckt"
         },
         {
@@ -12195,14 +12195,14 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 18.4,
+          "max": 18.5,
           "min": 10.5,
           "regen_prozent": 94,
-          "regen_mm": 38.85,
-          "wind_kmh": 24.2,
+          "regen_mm": 25.9,
+          "wind_kmh": 21.5,
           "boeen_kmh": 58.0,
-          "sonne_std": 1.5,
-          "text": "starke Regenschauer"
+          "sonne_std": 0.4,
+          "text": "Regenschauer"
         }
       ],
       "quelle_ersatz": "Open-Meteo"
@@ -12214,7 +12214,7 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 16.6,
+          "max": 16.4,
           "min": -2.4,
           "regen_prozent": 0,
           "regen_mm": 0.0,
@@ -12236,14 +12236,14 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 12.7,
+          "max": 12.8,
           "min": 8.6,
           "regen_prozent": 73,
-          "regen_mm": 33.5,
+          "regen_mm": 11.85,
           "wind_kmh": 19.6,
           "boeen_kmh": 28.1,
           "sonne_std": 0.0,
-          "text": "Regenschauer"
+          "text": "leichter Regen"
         }
       ],
       "stunden": [
@@ -12351,31 +12351,31 @@
         },
         {
           "zeit": "17:00",
-          "temp": 10.4,
+          "temp": 11.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "18:00",
-          "temp": 13.2,
+          "temp": 13.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 15.1,
+          "temp": 14.8,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 16.3,
+          "temp": 16.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 16.6,
+          "temp": 16.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -12387,7 +12387,7 @@
         },
         {
           "zeit": "23:00",
-          "temp": 12.6,
+          "temp": 12.5,
           "regen_mm": 0.0,
           "regen_prozent": 0
         }
@@ -12395,7 +12395,7 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 16.6,
+          "max": 16.4,
           "min": -2.4,
           "regen_prozent": 0,
           "regen_mm": 0.0,
@@ -12417,14 +12417,14 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 12.7,
+          "max": 12.8,
           "min": 8.6,
           "regen_prozent": 73,
-          "regen_mm": 33.5,
+          "regen_mm": 11.85,
           "wind_kmh": 19.6,
           "boeen_kmh": 28.1,
           "sonne_std": 0.0,
-          "text": "Regenschauer"
+          "text": "leichter Regen"
         }
       ],
       "quelle_ersatz": "Open-Meteo"
@@ -12436,19 +12436,19 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 12.3,
+          "max": 12.5,
           "min": -3.1,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 8.9,
-          "boeen_kmh": 16.9,
+          "wind_kmh": 8.4,
+          "boeen_kmh": 14.8,
           "sonne_std": 9.5,
           "text": "bedeckt"
         },
         {
           "datum": "2026-12-03",
           "max": 15.7,
-          "min": 3.3,
+          "min": 3.4,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 14.4,
@@ -12458,10 +12458,10 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 13.3,
+          "max": 13.6,
           "min": 5.7,
           "regen_prozent": 58,
-          "regen_mm": 2.1,
+          "regen_mm": 1.0,
           "wind_kmh": 12.7,
           "boeen_kmh": 23.4,
           "sonne_std": 4.1,
@@ -12573,43 +12573,43 @@
         },
         {
           "zeit": "17:00",
-          "temp": 7.3,
+          "temp": 8.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "18:00",
-          "temp": 10.5,
+          "temp": 10.7,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 11.6,
+          "temp": 11.8,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 12.2,
+          "temp": 12.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 12.1,
+          "temp": 12.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 10.6,
+          "temp": 10.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "23:00",
-          "temp": 7.9,
+          "temp": 8.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         }
@@ -12617,19 +12617,19 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 12.3,
+          "max": 12.5,
           "min": -3.1,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 8.9,
-          "boeen_kmh": 16.9,
+          "wind_kmh": 8.4,
+          "boeen_kmh": 14.8,
           "sonne_std": 9.5,
           "text": "bedeckt"
         },
         {
           "datum": "2026-12-03",
           "max": 15.7,
-          "min": 3.3,
+          "min": 3.4,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 14.4,
@@ -12639,10 +12639,10 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 13.3,
+          "max": 13.6,
           "min": 5.7,
           "regen_prozent": 58,
-          "regen_mm": 2.1,
+          "regen_mm": 1.0,
           "wind_kmh": 12.7,
           "boeen_kmh": 23.4,
           "sonne_std": 4.1,
@@ -12658,11 +12658,11 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 10.2,
+          "max": 10.8,
           "min": -0.2,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 6.8,
+          "wind_kmh": 7.0,
           "boeen_kmh": 19.1,
           "sonne_std": 9.5,
           "text": "bedeckt"
@@ -12670,7 +12670,7 @@
         {
           "datum": "2026-12-03",
           "max": 13.1,
-          "min": 0.5,
+          "min": 0.4,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 9.9,
@@ -12680,14 +12680,14 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 14.3,
+          "max": 13.2,
           "min": 4.1,
           "regen_prozent": 60,
-          "regen_mm": 0.4,
-          "wind_kmh": 6.4,
+          "regen_mm": 0.0,
+          "wind_kmh": 7.8,
           "boeen_kmh": 13.3,
-          "sonne_std": 6.1,
-          "text": "Nieselregen"
+          "sonne_std": 6.8,
+          "text": "Nebel"
         }
       ],
       "stunden": [
@@ -12795,43 +12795,43 @@
         },
         {
           "zeit": "17:00",
-          "temp": 7.8,
+          "temp": 9.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "18:00",
-          "temp": 8.9,
+          "temp": 9.6,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 9.8,
+          "temp": 10.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 10.2,
+          "temp": 10.8,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 10.1,
+          "temp": 10.7,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 9.5,
+          "temp": 10.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "23:00",
-          "temp": 7.8,
+          "temp": 8.3,
           "regen_mm": 0.0,
           "regen_prozent": 0
         }
@@ -12839,11 +12839,11 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 10.2,
+          "max": 10.8,
           "min": -0.2,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 6.8,
+          "wind_kmh": 7.0,
           "boeen_kmh": 19.1,
           "sonne_std": 9.5,
           "text": "bedeckt"
@@ -12851,7 +12851,7 @@
         {
           "datum": "2026-12-03",
           "max": 13.1,
-          "min": 0.5,
+          "min": 0.4,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 9.9,
@@ -12861,14 +12861,14 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 14.3,
+          "max": 13.2,
           "min": 4.1,
           "regen_prozent": 60,
-          "regen_mm": 0.4,
-          "wind_kmh": 6.4,
+          "regen_mm": 0.0,
+          "wind_kmh": 7.8,
           "boeen_kmh": 13.3,
-          "sonne_std": 6.1,
-          "text": "Nieselregen"
+          "sonne_std": 6.8,
+          "text": "Nebel"
         }
       ],
       "quelle_ersatz": "Open-Meteo"
@@ -12880,19 +12880,19 @@
       "om_tage": [
         {
           "datum": "2026-12-02",
-          "max": 10.4,
+          "max": 10.9,
           "min": -1.6,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 7.9,
-          "boeen_kmh": 15.8,
+          "wind_kmh": 8.1,
+          "boeen_kmh": 20.9,
           "sonne_std": 9.5,
           "text": "bedeckt"
         },
         {
           "datum": "2026-12-03",
           "max": 13.4,
-          "min": -0.4,
+          "min": -0.3,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 8.7,
@@ -12902,13 +12902,13 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 12.2,
+          "max": 12.1,
           "min": 3.7,
           "regen_prozent": 56,
-          "regen_mm": 0.7,
-          "wind_kmh": 8.0,
+          "regen_mm": 1.2,
+          "wind_kmh": 9.4,
           "boeen_kmh": 19.8,
-          "sonne_std": 4.9,
+          "sonne_std": 5.0,
           "text": "Nieselregen"
         }
       ],
@@ -13017,43 +13017,43 @@
         },
         {
           "zeit": "17:00",
-          "temp": 7.5,
+          "temp": 9.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "18:00",
-          "temp": 8.7,
+          "temp": 9.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 9.6,
+          "temp": 10.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 10.0,
+          "temp": 10.6,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 10.4,
+          "temp": 10.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 10.0,
+          "temp": 10.5,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "23:00",
-          "temp": 7.4,
+          "temp": 7.8,
           "regen_mm": 0.0,
           "regen_prozent": 0
         }
@@ -13061,19 +13061,19 @@
       "tage": [
         {
           "datum": "2026-12-02",
-          "max": 10.4,
+          "max": 10.9,
           "min": -1.6,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 7.9,
-          "boeen_kmh": 15.8,
+          "wind_kmh": 8.1,
+          "boeen_kmh": 20.9,
           "sonne_std": 9.5,
           "text": "bedeckt"
         },
         {
           "datum": "2026-12-03",
           "max": 13.4,
-          "min": -0.4,
+          "min": -0.3,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 8.7,
@@ -13083,13 +13083,13 @@
         },
         {
           "datum": "2026-12-04",
-          "max": 12.2,
+          "max": 12.1,
           "min": 3.7,
           "regen_prozent": 56,
-          "regen_mm": 0.7,
-          "wind_kmh": 8.0,
+          "regen_mm": 1.2,
+          "wind_kmh": 9.4,
           "boeen_kmh": 19.8,
-          "sonne_std": 4.9,
+          "sonne_std": 5.0,
           "text": "Nieselregen"
         }
       ],
@@ -13106,32 +13106,32 @@
           "min": 3.2,
           "regen_prozent": 13,
           "regen_mm": 0.0,
-          "wind_kmh": 15.1,
-          "boeen_kmh": 41.0,
+          "wind_kmh": 14.4,
+          "boeen_kmh": 40.7,
           "sonne_std": 8.5,
           "text": "heiter"
         },
         {
           "datum": "2026-12-03",
-          "max": 10.2,
-          "min": 2.3,
+          "max": 10.0,
+          "min": 2.5,
           "regen_prozent": 3,
           "regen_mm": 0.0,
-          "wind_kmh": 18.8,
-          "boeen_kmh": 50.8,
-          "sonne_std": 8.9,
+          "wind_kmh": 17.7,
+          "boeen_kmh": 47.2,
+          "sonne_std": 7.9,
           "text": "bedeckt"
         },
         {
           "datum": "2026-12-04",
-          "max": 13.3,
-          "min": 3.7,
+          "max": 13.5,
+          "min": 4.1,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 12.4,
-          "boeen_kmh": 33.5,
+          "wind_kmh": 11.5,
+          "boeen_kmh": 31.3,
           "sonne_std": 9.0,
-          "text": "meist sonnig"
+          "text": "klar"
         }
       ],
       "stunden": [
@@ -13215,31 +13215,31 @@
         },
         {
           "zeit": "13:00",
-          "temp": 8.3,
-          "regen_mm": 0.0,
-          "regen_prozent": 0
-        },
-        {
-          "zeit": "14:00",
           "temp": 8.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
+          "zeit": "14:00",
+          "temp": 7.8,
+          "regen_mm": 0.0,
+          "regen_prozent": 0
+        },
+        {
           "zeit": "15:00",
-          "temp": 7.4,
+          "temp": 7.2,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "16:00",
-          "temp": 6.5,
+          "temp": 6.4,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "17:00",
-          "temp": 5.7,
+          "temp": 5.5,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -13251,31 +13251,31 @@
         },
         {
           "zeit": "19:00",
-          "temp": 4.4,
+          "temp": 4.5,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 4.2,
+          "temp": 4.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "21:00",
-          "temp": 4.3,
+          "temp": 3.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "22:00",
-          "temp": 3.9,
+          "temp": 3.5,
           "regen_mm": 0.0,
           "regen_prozent": 3
         },
         {
           "zeit": "23:00",
-          "temp": 3.4,
+          "temp": 3.2,
           "regen_mm": 0.0,
           "regen_prozent": 3
         }
@@ -13287,32 +13287,32 @@
           "min": 3.2,
           "regen_prozent": 13,
           "regen_mm": 0.0,
-          "wind_kmh": 15.1,
-          "boeen_kmh": 41.0,
+          "wind_kmh": 14.4,
+          "boeen_kmh": 40.7,
           "sonne_std": 8.5,
           "text": "heiter"
         },
         {
           "datum": "2026-12-03",
-          "max": 10.2,
-          "min": 2.3,
+          "max": 10.0,
+          "min": 2.5,
           "regen_prozent": 3,
           "regen_mm": 0.0,
-          "wind_kmh": 18.8,
-          "boeen_kmh": 50.8,
-          "sonne_std": 8.9,
+          "wind_kmh": 17.7,
+          "boeen_kmh": 47.2,
+          "sonne_std": 7.9,
           "text": "bedeckt"
         },
         {
           "datum": "2026-12-04",
-          "max": 13.3,
-          "min": 3.7,
+          "max": 13.5,
+          "min": 4.1,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 12.4,
-          "boeen_kmh": 33.5,
+          "wind_kmh": 11.5,
+          "boeen_kmh": 31.3,
           "sonne_std": 9.0,
-          "text": "meist sonnig"
+          "text": "klar"
         }
       ],
       "quelle_ersatz": "Open-Meteo"
@@ -13335,23 +13335,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 7.3,
+          "max": 7.2,
           "min": 1.0,
           "regen_prozent": 40,
           "regen_mm": 0.0,
-          "wind_kmh": 6.0,
-          "boeen_kmh": 19.1,
+          "wind_kmh": 6.2,
+          "boeen_kmh": 17.3,
           "sonne_std": 6.7,
-          "text": "Nebel"
+          "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
           "max": 2.9,
-          "min": -0.6,
+          "min": -0.1,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 6.0,
-          "boeen_kmh": 14.0,
+          "wind_kmh": 4.4,
+          "boeen_kmh": 11.2,
           "sonne_std": 0.0,
           "text": "Nebel"
         }
@@ -13473,7 +13473,7 @@
         },
         {
           "zeit": "19:00",
-          "temp": 6.8,
+          "temp": 6.9,
           "regen_mm": 0.0,
           "regen_prozent": 33
         },
@@ -13486,18 +13486,18 @@
         {
           "zeit": "21:00",
           "temp": 7.2,
-          "regen_mm": 0.0,
+          "regen_mm": 0.1,
           "regen_prozent": 70
         },
         {
           "zeit": "22:00",
           "temp": 7.3,
-          "regen_mm": 0.1,
+          "regen_mm": 0.0,
           "regen_prozent": 68
         },
         {
           "zeit": "23:00",
-          "temp": 7.2,
+          "temp": 7.3,
           "regen_mm": 0.3,
           "regen_prozent": 63
         }
@@ -13516,23 +13516,23 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 7.3,
+          "max": 7.2,
           "min": 1.0,
           "regen_prozent": 40,
           "regen_mm": 0.0,
-          "wind_kmh": 6.0,
-          "boeen_kmh": 19.1,
+          "wind_kmh": 6.2,
+          "boeen_kmh": 17.3,
           "sonne_std": 6.7,
-          "text": "Nebel"
+          "text": "leichter Regen"
         },
         {
           "datum": "2026-12-04",
           "max": 2.9,
-          "min": -0.6,
+          "min": -0.1,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 6.0,
-          "boeen_kmh": 14.0,
+          "wind_kmh": 4.4,
+          "boeen_kmh": 11.2,
           "sonne_std": 0.0,
           "text": "Nebel"
         }
@@ -13547,7 +13547,7 @@
         {
           "datum": "2026-12-02",
           "max": 0.6,
-          "min": -1.6,
+          "min": -1.3,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 7.1,
@@ -13557,24 +13557,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": -0.1,
+          "max": 0.1,
           "min": -4.0,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 3.4,
+          "wind_kmh": 3.3,
           "boeen_kmh": 5.4,
-          "sonne_std": 3.0,
+          "sonne_std": 3.4,
           "text": "Schneegriesel"
         },
         {
           "datum": "2026-12-04",
-          "max": -2.2,
-          "min": -5.0,
+          "max": -2.6,
+          "min": -4.6,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 3.9,
-          "boeen_kmh": 8.2,
-          "sonne_std": 0.2,
+          "boeen_kmh": 9.4,
+          "sonne_std": 0.0,
           "text": "Nebel"
         }
       ],
@@ -13695,13 +13695,13 @@
         },
         {
           "zeit": "19:00",
-          "temp": -0.8,
+          "temp": -0.7,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": -1.0,
+          "temp": -0.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -13713,13 +13713,13 @@
         },
         {
           "zeit": "22:00",
-          "temp": -1.2,
+          "temp": -1.1,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "23:00",
-          "temp": -1.2,
+          "temp": -1.0,
           "regen_mm": 0.0,
           "regen_prozent": 0
         }
@@ -13728,7 +13728,7 @@
         {
           "datum": "2026-12-02",
           "max": 0.6,
-          "min": -1.6,
+          "min": -1.3,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 7.1,
@@ -13738,24 +13738,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": -0.1,
+          "max": 0.1,
           "min": -4.0,
           "regen_prozent": 0,
           "regen_mm": 0.0,
-          "wind_kmh": 3.4,
+          "wind_kmh": 3.3,
           "boeen_kmh": 5.4,
-          "sonne_std": 3.0,
+          "sonne_std": 3.4,
           "text": "Schneegriesel"
         },
         {
           "datum": "2026-12-04",
-          "max": -2.2,
-          "min": -5.0,
+          "max": -2.6,
+          "min": -4.6,
           "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 3.9,
-          "boeen_kmh": 8.2,
-          "sonne_std": 0.2,
+          "boeen_kmh": 9.4,
+          "sonne_std": 0.0,
           "text": "Nebel"
         }
       ],
@@ -13779,24 +13779,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 7.6,
-          "min": 5.5,
+          "max": 7.4,
+          "min": 5.6,
           "regen_prozent": 55,
-          "regen_mm": 3.7,
-          "wind_kmh": 9.7,
-          "boeen_kmh": 18.0,
+          "regen_mm": 5.1,
+          "wind_kmh": 8.6,
+          "boeen_kmh": 17.3,
           "sonne_std": 0.0,
           "text": "Nieselregen"
         },
         {
           "datum": "2026-12-04",
-          "max": 8.9,
-          "min": 2.6,
+          "max": 9.2,
+          "min": 4.9,
           "regen_prozent": 2,
-          "regen_mm": 0.3,
-          "wind_kmh": 10.8,
-          "boeen_kmh": 19.1,
-          "sonne_std": 4.7,
+          "regen_mm": 2.3,
+          "wind_kmh": 8.3,
+          "boeen_kmh": 14.0,
+          "sonne_std": 6.0,
           "text": "Nieselregen"
         }
       ],
@@ -13899,7 +13899,7 @@
         },
         {
           "zeit": "16:00",
-          "temp": 6.2,
+          "temp": 5.9,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -13911,19 +13911,19 @@
         },
         {
           "zeit": "18:00",
-          "temp": 5.6,
+          "temp": 5.8,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "19:00",
-          "temp": 5.6,
+          "temp": 5.7,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
         {
           "zeit": "20:00",
-          "temp": 5.6,
+          "temp": 5.7,
           "regen_mm": 0.0,
           "regen_prozent": 0
         },
@@ -13941,7 +13941,7 @@
         },
         {
           "zeit": "23:00",
-          "temp": 5.8,
+          "temp": 5.7,
           "regen_mm": 0.0,
           "regen_prozent": 8
         }
@@ -13960,24 +13960,24 @@
         },
         {
           "datum": "2026-12-03",
-          "max": 7.6,
-          "min": 5.5,
+          "max": 7.4,
+          "min": 5.6,
           "regen_prozent": 55,
-          "regen_mm": 3.7,
-          "wind_kmh": 9.7,
-          "boeen_kmh": 18.0,
+          "regen_mm": 5.1,
+          "wind_kmh": 8.6,
+          "boeen_kmh": 17.3,
           "sonne_std": 0.0,
           "text": "Nieselregen"
         },
         {
           "datum": "2026-12-04",
-          "max": 8.9,
-          "min": 2.6,
+          "max": 9.2,
+          "min": 4.9,
           "regen_prozent": 2,
-          "regen_mm": 0.3,
-          "wind_kmh": 10.8,
-          "boeen_kmh": 19.1,
-          "sonne_std": 4.7,
+          "regen_mm": 2.3,
+          "wind_kmh": 8.3,
+          "boeen_kmh": 14.0,
+          "sonne_std": 6.0,
           "text": "Nieselregen"
         }
       ],
