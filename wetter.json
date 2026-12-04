@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-04T10:59:17+00:00",
+  "erzeugt": "2026-12-04T11:28:47+00:00",
   "quelle": "Kachelmannwetter / Meteologix AG",
   "quelle_2": "Open-Meteo (CC BY 4.0)",
   "hinweis_wind": "Kachelmann liefert Wind und Boeen in m/s. Ab dem 19.08.2026 werden sie mit 3,6 in km/h umgerechnet; der Rohwert steht in wind_ms_roh/boeen_ms_roh. Kachelmann-Wind und om_tage-Wind bleiben trotzdem unterschiedliche Groessen: om_tage fuehrt Tagesmaxima, Kachelmann offenbar einen Mittelwert. Bei den Boeen stimmen beide nach der Umrechnung ueberein, beim Mittelwind nicht.",
@@ -132,7 +132,7 @@
         "lat": 50.201,
         "lon": 8.578,
         "timeZone": "Europe/Berlin",
-        "run": "2026-12-04T11:59:20+01:00",
+        "run": "2026-12-04T12:28:49+01:00",
         "nextFullMoon": "2026-12-24T02:29:47+01:00",
         "nextNewMoon": "2026-12-09T01:52:49+01:00",
         "dailyData": [
@@ -1141,7 +1141,7 @@
         "lat": 50.227,
         "lon": 8.618,
         "timeZone": "Europe/Berlin",
-        "run": "2026-12-04T11:59:22+01:00",
+        "run": "2026-12-04T12:28:51+01:00",
         "nextFullMoon": "2026-12-24T02:29:47+01:00",
         "nextNewMoon": "2026-12-09T01:52:49+01:00",
         "dailyData": [
@@ -2020,7 +2020,7 @@
         "lat": 50.111,
         "lon": 8.682,
         "timeZone": "Europe/Berlin",
-        "run": "2026-12-04T11:59:23+01:00",
+        "run": "2026-12-04T12:28:52+01:00",
         "nextFullMoon": "2026-12-24T02:29:47+01:00",
         "nextNewMoon": "2026-12-09T01:52:49+01:00",
         "dailyData": [
@@ -2627,7 +2627,7 @@
         "lat": 51.816,
         "lon": 3.925,
         "timeZone": "Europe/Amsterdam",
-        "run": "2026-12-04T11:59:25+01:00",
+        "run": "2026-12-04T12:28:54+01:00",
         "nextFullMoon": "2026-12-24T02:29:47+01:00",
         "nextNewMoon": "2026-12-09T01:52:49+01:00",
         "dailyData": [
@@ -3337,7 +3337,7 @@
           "datum": "2026-12-05",
           "max": 7.7,
           "min": 3.9,
-          "regen_prozent": 0,
+          "regen_prozent": 2,
           "regen_mm": 0.0,
           "wind_kmh": 11.5,
           "boeen_kmh": 18.4,
@@ -4422,7 +4422,7 @@
           "datum": "2026-12-06",
           "max": 29.9,
           "min": 24.6,
-          "regen_prozent": 100,
+          "regen_prozent": 98,
           "regen_mm": 1.7,
           "wind_kmh": 9.2,
           "boeen_kmh": 27.7,
@@ -4447,13 +4447,13 @@
           "zeit": "02:00",
           "temp": 28.6,
           "regen_mm": 0.0,
-          "regen_prozent": 6
+          "regen_prozent": 5
         },
         {
           "zeit": "03:00",
           "temp": 30.1,
           "regen_mm": 0.0,
-          "regen_prozent": 11
+          "regen_prozent": 10
         },
         {
           "zeit": "04:00",
@@ -4465,25 +4465,25 @@
           "zeit": "05:00",
           "temp": 28.1,
           "regen_mm": 2.0,
-          "regen_prozent": 43
+          "regen_prozent": 47
         },
         {
           "zeit": "06:00",
           "temp": 27.0,
           "regen_mm": 4.5,
-          "regen_prozent": 70
+          "regen_prozent": 78
         },
         {
           "zeit": "07:00",
           "temp": 28.0,
           "regen_mm": 0.2,
-          "regen_prozent": 90
+          "regen_prozent": 100
         },
         {
           "zeit": "08:00",
           "temp": 28.3,
           "regen_mm": 0.0,
-          "regen_prozent": 99
+          "regen_prozent": 100
         },
         {
           "zeit": "09:00",
@@ -4501,43 +4501,43 @@
           "zeit": "11:00",
           "temp": 28.3,
           "regen_mm": 0.2,
-          "regen_prozent": 97
+          "regen_prozent": 88
         },
         {
           "zeit": "12:00",
           "temp": 27.2,
           "regen_mm": 0.1,
-          "regen_prozent": 90
+          "regen_prozent": 70
         },
         {
           "zeit": "13:00",
           "temp": 26.5,
           "regen_mm": 0.0,
-          "regen_prozent": 78
+          "regen_prozent": 53
         },
         {
           "zeit": "14:00",
           "temp": 26.1,
           "regen_mm": 0.0,
-          "regen_prozent": 57
+          "regen_prozent": 36
         },
         {
           "zeit": "15:00",
           "temp": 26.0,
           "regen_mm": 0.0,
-          "regen_prozent": 30
+          "regen_prozent": 18
         },
         {
           "zeit": "16:00",
           "temp": 25.7,
           "regen_mm": 0.0,
-          "regen_prozent": 10
+          "regen_prozent": 6
         },
         {
           "zeit": "17:00",
           "temp": 25.6,
           "regen_mm": 0.0,
-          "regen_prozent": 2
+          "regen_prozent": 1
         },
         {
           "zeit": "18:00",
@@ -4555,25 +4555,25 @@
           "zeit": "20:00",
           "temp": 25.4,
           "regen_mm": 0.0,
-          "regen_prozent": 3
+          "regen_prozent": 1
         },
         {
           "zeit": "21:00",
           "temp": 25.2,
           "regen_mm": 0.0,
-          "regen_prozent": 5
+          "regen_prozent": 1
         },
         {
           "zeit": "22:00",
           "temp": 25.2,
           "regen_mm": 0.0,
-          "regen_prozent": 8
+          "regen_prozent": 2
         },
         {
           "zeit": "23:00",
           "temp": 25.3,
           "regen_mm": 0.1,
-          "regen_prozent": 13
+          "regen_prozent": 4
         }
       ],
       "tage": [
@@ -4603,7 +4603,7 @@
           "datum": "2026-12-06",
           "max": 29.9,
           "min": 24.6,
-          "regen_prozent": 100,
+          "regen_prozent": 98,
           "regen_mm": 1.7,
           "wind_kmh": 9.2,
           "boeen_kmh": 27.7,
@@ -4622,7 +4622,7 @@
           "datum": "2026-12-04",
           "max": 30.9,
           "min": 26.1,
-          "regen_prozent": 70,
+          "regen_prozent": 57,
           "regen_mm": 1.8,
           "wind_kmh": 17.5,
           "boeen_kmh": 43.9,
@@ -4633,7 +4633,7 @@
           "datum": "2026-12-05",
           "max": 30.3,
           "min": 25.3,
-          "regen_prozent": 83,
+          "regen_prozent": 94,
           "regen_mm": 3.4,
           "wind_kmh": 19.6,
           "boeen_kmh": 43.2,
@@ -4669,133 +4669,133 @@
           "zeit": "02:00",
           "temp": 28.3,
           "regen_mm": 0.0,
-          "regen_prozent": 10
+          "regen_prozent": 11
         },
         {
           "zeit": "03:00",
           "temp": 29.3,
           "regen_mm": 0.0,
-          "regen_prozent": 10
+          "regen_prozent": 13
         },
         {
           "zeit": "04:00",
           "temp": 29.6,
           "regen_mm": 0.0,
-          "regen_prozent": 10
+          "regen_prozent": 14
         },
         {
           "zeit": "05:00",
           "temp": 30.1,
           "regen_mm": 0.0,
-          "regen_prozent": 9
+          "regen_prozent": 10
         },
         {
           "zeit": "06:00",
           "temp": 29.9,
           "regen_mm": 0.0,
-          "regen_prozent": 9
+          "regen_prozent": 5
         },
         {
           "zeit": "07:00",
           "temp": 30.4,
           "regen_mm": 0.0,
-          "regen_prozent": 10
+          "regen_prozent": 4
         },
         {
           "zeit": "08:00",
           "temp": 30.7,
           "regen_mm": 0.0,
-          "regen_prozent": 13
+          "regen_prozent": 9
         },
         {
           "zeit": "09:00",
           "temp": 30.9,
           "regen_mm": 0.0,
-          "regen_prozent": 17
+          "regen_prozent": 18
         },
         {
           "zeit": "10:00",
           "temp": 30.3,
           "regen_mm": 0.1,
-          "regen_prozent": 25
+          "regen_prozent": 27
         },
         {
           "zeit": "11:00",
           "temp": 28.8,
           "regen_mm": 0.2,
-          "regen_prozent": 39
+          "regen_prozent": 38
         },
         {
           "zeit": "12:00",
           "temp": 26.8,
           "regen_mm": 0.4,
-          "regen_prozent": 55
+          "regen_prozent": 50
         },
         {
           "zeit": "13:00",
           "temp": 26.7,
           "regen_mm": 0.1,
-          "regen_prozent": 67
+          "regen_prozent": 57
         },
         {
           "zeit": "14:00",
           "temp": 27.0,
           "regen_mm": 0.0,
-          "regen_prozent": 70
+          "regen_prozent": 55
         },
         {
           "zeit": "15:00",
           "temp": 27.4,
           "regen_mm": 0.0,
-          "regen_prozent": 69
+          "regen_prozent": 48
         },
         {
           "zeit": "16:00",
           "temp": 27.7,
           "regen_mm": 0.0,
-          "regen_prozent": 65
+          "regen_prozent": 41
         },
         {
           "zeit": "17:00",
           "temp": 27.7,
           "regen_mm": 0.0,
-          "regen_prozent": 58
+          "regen_prozent": 35
         },
         {
           "zeit": "18:00",
           "temp": 27.5,
           "regen_mm": 0.0,
-          "regen_prozent": 48
+          "regen_prozent": 28
         },
         {
           "zeit": "19:00",
           "temp": 27.5,
           "regen_mm": 0.0,
-          "regen_prozent": 41
+          "regen_prozent": 25
         },
         {
           "zeit": "20:00",
           "temp": 27.3,
           "regen_mm": 0.0,
-          "regen_prozent": 39
+          "regen_prozent": 26
         },
         {
           "zeit": "21:00",
           "temp": 26.8,
           "regen_mm": 0.1,
-          "regen_prozent": 39
+          "regen_prozent": 31
         },
         {
           "zeit": "22:00",
           "temp": 26.2,
           "regen_mm": 0.7,
-          "regen_prozent": 39
+          "regen_prozent": 35
         },
         {
           "zeit": "23:00",
           "temp": 26.1,
           "regen_mm": 0.2,
-          "regen_prozent": 37
+          "regen_prozent": 40
         }
       ],
       "tage": [
@@ -4803,7 +4803,7 @@
           "datum": "2026-12-04",
           "max": 30.9,
           "min": 26.1,
-          "regen_prozent": 70,
+          "regen_prozent": 57,
           "regen_mm": 1.8,
           "wind_kmh": 17.5,
           "boeen_kmh": 43.9,
@@ -4814,7 +4814,7 @@
           "datum": "2026-12-05",
           "max": 30.3,
           "min": 25.3,
-          "regen_prozent": 83,
+          "regen_prozent": 94,
           "regen_mm": 3.4,
           "wind_kmh": 19.6,
           "boeen_kmh": 43.2,
@@ -5310,7 +5310,7 @@
           "datum": "2026-12-06",
           "max": 1.9,
           "min": -1.1,
-          "regen_prozent": 2,
+          "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 7.6,
           "boeen_kmh": 15.8,
@@ -5491,7 +5491,7 @@
           "datum": "2026-12-06",
           "max": 1.9,
           "min": -1.1,
-          "regen_prozent": 2,
+          "regen_prozent": 0,
           "regen_mm": 0.0,
           "wind_kmh": 7.6,
           "boeen_kmh": 15.8,
@@ -5857,7 +5857,7 @@
           "zeit": "15:00",
           "temp": 11.7,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 2
         },
         {
           "zeit": "16:00",
@@ -5954,7 +5954,7 @@
           "datum": "2026-12-04",
           "max": 24.6,
           "min": 21.0,
-          "regen_prozent": 89,
+          "regen_prozent": 93,
           "regen_mm": 3.4,
           "wind_kmh": 21.1,
           "boeen_kmh": 50.0,
@@ -5965,7 +5965,7 @@
           "datum": "2026-12-05",
           "max": 26.2,
           "min": 21.3,
-          "regen_prozent": 75,
+          "regen_prozent": 63,
           "regen_mm": 3.4,
           "wind_kmh": 25.8,
           "boeen_kmh": 59.8,
@@ -5976,7 +5976,7 @@
           "datum": "2026-12-06",
           "max": 26.2,
           "min": 21.5,
-          "regen_prozent": 47,
+          "regen_prozent": 45,
           "regen_mm": 1.4,
           "wind_kmh": 27.0,
           "boeen_kmh": 63.7,
@@ -5989,7 +5989,7 @@
           "zeit": "00:00",
           "temp": 24.5,
           "regen_mm": 0.3,
-          "regen_prozent": 25
+          "regen_prozent": 26
         },
         {
           "zeit": "01:00",
@@ -6001,97 +6001,97 @@
           "zeit": "02:00",
           "temp": 24.3,
           "regen_mm": 0.2,
-          "regen_prozent": 26
+          "regen_prozent": 22
         },
         {
           "zeit": "03:00",
           "temp": 24.0,
           "regen_mm": 0.2,
-          "regen_prozent": 20
+          "regen_prozent": 11
         },
         {
           "zeit": "04:00",
           "temp": 23.3,
           "regen_mm": 0.1,
-          "regen_prozent": 14
+          "regen_prozent": 2
         },
         {
           "zeit": "05:00",
           "temp": 22.6,
           "regen_mm": 0.0,
-          "regen_prozent": 11
+          "regen_prozent": 0
         },
         {
           "zeit": "06:00",
           "temp": 22.5,
           "regen_mm": 0.0,
-          "regen_prozent": 8
+          "regen_prozent": 0
         },
         {
           "zeit": "07:00",
           "temp": 22.5,
           "regen_mm": 0.0,
-          "regen_prozent": 6
+          "regen_prozent": 0
         },
         {
           "zeit": "08:00",
           "temp": 22.4,
           "regen_mm": 0.0,
-          "regen_prozent": 3
+          "regen_prozent": 1
         },
         {
           "zeit": "09:00",
           "temp": 22.5,
           "regen_mm": 0.0,
-          "regen_prozent": 1
+          "regen_prozent": 2
         },
         {
           "zeit": "10:00",
           "temp": 21.7,
           "regen_mm": 0.0,
-          "regen_prozent": 4
+          "regen_prozent": 6
         },
         {
           "zeit": "11:00",
           "temp": 21.6,
           "regen_mm": 0.0,
-          "regen_prozent": 16
+          "regen_prozent": 12
         },
         {
           "zeit": "12:00",
           "temp": 21.4,
           "regen_mm": 0.0,
-          "regen_prozent": 33
+          "regen_prozent": 19
         },
         {
           "zeit": "13:00",
           "temp": 21.0,
           "regen_mm": 0.1,
-          "regen_prozent": 49
+          "regen_prozent": 29
         },
         {
           "zeit": "14:00",
           "temp": 21.2,
           "regen_mm": 0.0,
-          "regen_prozent": 63
+          "regen_prozent": 44
         },
         {
           "zeit": "15:00",
           "temp": 21.3,
           "regen_mm": 0.0,
-          "regen_prozent": 75
+          "regen_prozent": 61
         },
         {
           "zeit": "16:00",
           "temp": 21.1,
           "regen_mm": 0.1,
-          "regen_prozent": 84
+          "regen_prozent": 75
         },
         {
           "zeit": "17:00",
           "temp": 21.0,
           "regen_mm": 0.1,
-          "regen_prozent": 88
+          "regen_prozent": 84
         },
         {
           "zeit": "18:00",
@@ -6103,31 +6103,31 @@
           "zeit": "19:00",
           "temp": 21.4,
           "regen_mm": 0.2,
-          "regen_prozent": 88
+          "regen_prozent": 92
         },
         {
           "zeit": "20:00",
           "temp": 21.9,
           "regen_mm": 0.4,
-          "regen_prozent": 85
+          "regen_prozent": 93
         },
         {
           "zeit": "21:00",
           "temp": 23.1,
           "regen_mm": 0.2,
-          "regen_prozent": 79
+          "regen_prozent": 92
         },
         {
           "zeit": "22:00",
           "temp": 23.6,
           "regen_mm": 0.5,
-          "regen_prozent": 75
+          "regen_prozent": 88
         },
         {
           "zeit": "23:00",
           "temp": 23.9,
           "regen_mm": 0.7,
-          "regen_prozent": 74
+          "regen_prozent": 77
         }
       ],
       "tage": [
@@ -6135,7 +6135,7 @@
           "datum": "2026-12-04",
           "max": 24.6,
           "min": 21.0,
-          "regen_prozent": 89,
+          "regen_prozent": 93,
           "regen_mm": 3.4,
           "wind_kmh": 21.1,
           "boeen_kmh": 50.0,
@@ -6146,7 +6146,7 @@
           "datum": "2026-12-05",
           "max": 26.2,
           "min": 21.3,
-          "regen_prozent": 75,
+          "regen_prozent": 63,
           "regen_mm": 3.4,
           "wind_kmh": 25.8,
           "boeen_kmh": 59.8,
@@ -6157,7 +6157,7 @@
           "datum": "2026-12-06",
           "max": 26.2,
           "min": 21.5,
-          "regen_prozent": 47,
+          "regen_prozent": 45,
           "regen_mm": 1.4,
           "wind_kmh": 27.0,
           "boeen_kmh": 63.7,
@@ -9117,7 +9117,7 @@
           "datum": "2026-12-06",
           "max": 7.0,
           "min": 4.7,
-          "regen_prozent": 0,
+          "regen_prozent": 2,
           "regen_mm": 0.58,
           "wind_kmh": 11.5,
           "boeen_kmh": 19.8,
@@ -9298,7 +9298,7 @@
           "datum": "2026-12-06",
           "max": 7.0,
           "min": 4.7,
-          "regen_prozent": 0,
+          "regen_prozent": 2,
           "regen_mm": 0.58,
           "wind_kmh": 11.5,
           "boeen_kmh": 19.8,
@@ -9317,7 +9317,7 @@
           "datum": "2026-12-04",
           "max": 9.3,
           "min": 3.6,
-          "regen_prozent": 9,
+          "regen_prozent": 32,
           "regen_mm": 0.0,
           "wind_kmh": 11.2,
           "boeen_kmh": 19.4,
@@ -9364,13 +9364,13 @@
           "zeit": "02:00",
           "temp": 6.5,
           "regen_mm": 0.0,
-          "regen_prozent": 4
+          "regen_prozent": 3
         },
         {
           "zeit": "03:00",
           "temp": 5.3,
           "regen_mm": 0.0,
-          "regen_prozent": 2
+          "regen_prozent": 0
         },
         {
           "zeit": "04:00",
@@ -9382,49 +9382,49 @@
           "zeit": "05:00",
           "temp": 4.2,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 7
         },
         {
           "zeit": "06:00",
           "temp": 6.1,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 17
         },
         {
           "zeit": "07:00",
           "temp": 5.0,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 25
         },
         {
           "zeit": "08:00",
           "temp": 5.2,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 30
         },
         {
           "zeit": "09:00",
           "temp": 6.4,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 32
         },
         {
           "zeit": "10:00",
           "temp": 6.7,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 31
         },
         {
           "zeit": "11:00",
           "temp": 7.2,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 22
         },
         {
           "zeit": "12:00",
           "temp": 7.9,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 9
         },
         {
           "zeit": "13:00",
@@ -9498,7 +9498,7 @@
           "datum": "2026-12-04",
           "max": 9.3,
           "min": 3.6,
-          "regen_prozent": 9,
+          "regen_prozent": 32,
           "regen_mm": 0.0,
           "wind_kmh": 11.2,
           "boeen_kmh": 19.4,
@@ -9561,7 +9561,7 @@
           "datum": "2026-12-06",
           "max": 7.0,
           "min": 3.2,
-          "regen_prozent": 0,
+          "regen_prozent": 2,
           "regen_mm": 0.83,
           "wind_kmh": 8.3,
           "boeen_kmh": 18.0,
@@ -9742,7 +9742,7 @@
           "datum": "2026-12-06",
           "max": 7.0,
           "min": 3.2,
-          "regen_prozent": 0,
+          "regen_prozent": 2,
           "regen_mm": 0.83,
           "wind_kmh": 8.3,
           "boeen_kmh": 18.0,
@@ -9830,7 +9830,7 @@
           "datum": "2026-12-06",
           "max": 7.0,
           "min": 4.5,
-          "regen_prozent": 0,
+          "regen_prozent": 2,
           "regen_mm": 0.83,
           "wind_kmh": 10.4,
           "boeen_kmh": 15.8,
@@ -9994,7 +9994,7 @@
           "datum": "2026-12-04",
           "max": 9.5,
           "min": 4.4,
-          "regen_prozent": 12,
+          "regen_prozent": 25,
           "regen_mm": 0.0,
           "wind_kmh": 10.1,
           "boeen_kmh": 17.6,
@@ -10005,7 +10005,7 @@
           "datum": "2026-12-05",
           "max": 7.3,
           "min": 3.8,
-          "regen_prozent": 0,
+          "regen_prozent": 2,
           "regen_mm": 0.0,
           "wind_kmh": 11.5,
           "boeen_kmh": 21.2,
@@ -10041,13 +10041,13 @@
           "zeit": "02:00",
           "temp": 6.0,
           "regen_mm": 0.0,
-          "regen_prozent": 7
+          "regen_prozent": 6
         },
         {
           "zeit": "03:00",
           "temp": 5.9,
           "regen_mm": 0.0,
-          "regen_prozent": 3
+          "regen_prozent": 2
         },
         {
           "zeit": "04:00",
@@ -10059,49 +10059,49 @@
           "zeit": "05:00",
           "temp": 4.7,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 4
         },
         {
           "zeit": "06:00",
           "temp": 6.7,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 12
         },
         {
           "zeit": "07:00",
           "temp": 5.7,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 18
         },
         {
           "zeit": "08:00",
           "temp": 5.5,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 22
         },
         {
           "zeit": "09:00",
           "temp": 6.6,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 25
         },
         {
           "zeit": "10:00",
           "temp": 6.7,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 25
         },
         {
           "zeit": "11:00",
           "temp": 7.3,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 18
         },
         {
           "zeit": "12:00",
           "temp": 8.4,
           "regen_mm": 0.0,
-          "regen_prozent": 0
+          "regen_prozent": 8
         },
         {
           "zeit": "13:00",
@@ -10175,7 +10175,7 @@
           "datum": "2026-12-04",
           "max": 9.5,
           "min": 4.4,
-          "regen_prozent": 12,
+          "regen_prozent": 25,
           "regen_mm": 0.0,
           "wind_kmh": 10.1,
           "boeen_kmh": 17.6,
@@ -10186,7 +10186,7 @@
           "datum": "2026-12-05",
           "max": 7.3,
           "min": 3.8,
-          "regen_prozent": 0,
+          "regen_prozent": 2,
           "regen_mm": 0.0,
           "wind_kmh": 11.5,
           "boeen_kmh": 21.2,
@@ -10904,7 +10904,7 @@
           "datum": "2026-12-06",
           "max": 4.3,
           "min": -1.7,
-          "regen_prozent": 0,
+          "regen_prozent": 2,
           "regen_mm": 0.3,
           "wind_kmh": 9.0,
           "boeen_kmh": 15.5,
@@ -11085,7 +11085,7 @@
           "datum": "2026-12-06",
           "max": 4.3,
           "min": -1.7,
-          "regen_prozent": 0,
+          "regen_prozent": 2,
           "regen_mm": 0.3,
           "wind_kmh": 9.0,
           "boeen_kmh": 15.5,
@@ -11115,7 +11115,7 @@
           "datum": "2026-12-05",
           "max": 21.4,
           "min": 13.4,
-          "regen_prozent": 81,
+          "regen_prozent": 65,
           "regen_mm": 3.6,
           "wind_kmh": 16.3,
           "boeen_kmh": 34.9,
@@ -11296,7 +11296,7 @@
           "datum": "2026-12-05",
           "max": 21.4,
           "min": 13.4,
-          "regen_prozent": 81,
+          "regen_prozent": 65,
           "regen_mm": 3.6,
           "wind_kmh": 16.3,
           "boeen_kmh": 34.9,
@@ -11337,7 +11337,7 @@
           "datum": "2026-12-05",
           "max": 23.2,
           "min": 18.6,
-          "regen_prozent": 37,
+          "regen_prozent": 23,
           "regen_mm": 1.1,
           "wind_kmh": 13.5,
           "boeen_kmh": 28.4,
@@ -11433,13 +11433,13 @@
           "zeit": "12:00",
           "temp": 20.4,
           "regen_mm": 0.0,
-          "regen_prozent": 31
+          "regen_prozent": 30
         },
         {
           "zeit": "13:00",
           "temp": 19.8,
           "regen_mm": 0.0,
-          "regen_prozent": 9
+          "regen_prozent": 19
         },
         {
           "zeit": "14:00",
@@ -11451,7 +11451,7 @@
           "zeit": "15:00",
           "temp": 20.6,
           "regen_mm": 0.0,
-          "regen_prozent": 5
+          "regen_prozent": 4
         },
         {
           "zeit": "16:00",
@@ -11463,19 +11463,19 @@
           "zeit": "17:00",
           "temp": 22.8,
           "regen_mm": 0.0,
-          "regen_prozent": 2
+          "regen_prozent": 1
         },
         {
           "zeit": "18:00",
           "temp": 23.5,
           "regen_mm": 0.0,
-          "regen_prozent": 2
+          "regen_prozent": 1
         },
         {
           "zeit": "19:00",
           "temp": 24.1,
           "regen_mm": 0.0,
-          "regen_prozent": 2
+          "regen_prozent": 1
         },
         {
           "zeit": "20:00",
@@ -11487,13 +11487,13 @@
           "zeit": "21:00",
           "temp": 24.9,
           "regen_mm": 0.0,
-          "regen_prozent": 2
+          "regen_prozent": 1
         },
         {
           "zeit": "22:00",
           "temp": 24.8,
           "regen_mm": 0.0,
-          "regen_prozent": 2
+          "regen_prozent": 1
         },
         {
           "zeit": "23:00",
@@ -11518,7 +11518,7 @@
           "datum": "2026-12-05",
           "max": 23.2,
           "min": 18.6,
-          "regen_prozent": 37,
+          "regen_prozent": 23,
           "regen_mm": 1.1,
           "wind_kmh": 13.5,
           "boeen_kmh": 28.4,
@@ -11559,7 +11559,7 @@
           "datum": "2026-12-05",
           "max": 25.1,
           "min": 21.0,
-          "regen_prozent": 18,
+          "regen_prozent": 17,
           "regen_mm": 0.4,
           "wind_kmh": 11.0,
           "boeen_kmh": 22.7,
@@ -11655,7 +11655,7 @@
           "zeit": "12:00",
           "temp": 22.9,
           "regen_mm": 1.4,
-          "regen_prozent": 31
+          "regen_prozent": 39
         },
         {
           "zeit": "13:00",
@@ -11667,7 +11667,7 @@
           "zeit": "14:00",
           "temp": 22.5,
           "regen_mm": 0.0,
-          "regen_prozent": 10
+          "regen_prozent": 12
         },
         {
           "zeit": "15:00",
@@ -11685,7 +11685,7 @@
           "zeit": "17:00",
           "temp": 24.8,
           "regen_mm": 0.0,
-          "regen_prozent": 1
+          "regen_prozent": 2
         },
         {
           "zeit": "18:00",
@@ -11697,25 +11697,25 @@
           "zeit": "19:00",
           "temp": 25.9,
           "regen_mm": 0.0,
-          "regen_prozent": 2
+          "regen_prozent": 3
         },
         {
           "zeit": "20:00",
           "temp": 26.0,
           "regen_mm": 0.0,
-          "regen_prozent": 11
+          "regen_prozent": 13
         },
         {
           "zeit": "21:00",
           "temp": 25.9,
           "regen_mm": 0.0,
-          "regen_prozent": 6
+          "regen_prozent": 3
         },
         {
           "zeit": "22:00",
           "temp": 25.5,
           "regen_mm": 0.0,
-          "regen_prozent": 7
+          "regen_prozent": 9
         },
         {
           "zeit": "23:00",
@@ -11740,7 +11740,7 @@
           "datum": "2026-12-05",
           "max": 25.1,
           "min": 21.0,
-          "regen_prozent": 18,
+          "regen_prozent": 17,
           "regen_mm": 0.4,
           "wind_kmh": 11.0,
           "boeen_kmh": 22.7,
@@ -11770,7 +11770,7 @@
           "datum": "2026-12-04",
           "max": 22.1,
           "min": 15.6,
-          "regen_prozent": 91,
+          "regen_prozent": 97,
           "regen_mm": 54.4,
           "wind_kmh": 27.9,
           "boeen_kmh": 57.2,
@@ -11877,73 +11877,73 @@
           "zeit": "12:00",
           "temp": 18.8,
           "regen_mm": 3.2,
-          "regen_prozent": 91
+          "regen_prozent": 97
         },
         {
           "zeit": "13:00",
           "temp": 18.8,
           "regen_mm": 6.5,
-          "regen_prozent": 87
+          "regen_prozent": 93
         },
         {
           "zeit": "14:00",
           "temp": 19.0,
           "regen_mm": 3.6,
-          "regen_prozent": 75
+          "regen_prozent": 72
         },
         {
           "zeit": "15:00",
           "temp": 19.5,
           "regen_mm": 0.0,
-          "regen_prozent": 49
+          "regen_prozent": 62
         },
         {
           "zeit": "16:00",
           "temp": 20.1,
           "regen_mm": 0.0,
-          "regen_prozent": 30
+          "regen_prozent": 38
         },
         {
           "zeit": "17:00",
           "temp": 20.9,
           "regen_mm": 0.7,
-          "regen_prozent": 31
+          "regen_prozent": 23
         },
         {
           "zeit": "18:00",
           "temp": 20.3,
           "regen_mm": 0.0,
-          "regen_prozent": 24
+          "regen_prozent": 22
         },
         {
           "zeit": "19:00",
           "temp": 20.8,
           "regen_mm": 0.0,
-          "regen_prozent": 35
+          "regen_prozent": 29
         },
         {
           "zeit": "20:00",
           "temp": 22.0,
           "regen_mm": 0.0,
-          "regen_prozent": 35
+          "regen_prozent": 46
         },
         {
           "zeit": "21:00",
           "temp": 21.9,
           "regen_mm": 2.5,
-          "regen_prozent": 39
+          "regen_prozent": 37
         },
         {
           "zeit": "22:00",
           "temp": 21.5,
           "regen_mm": 0.7,
-          "regen_prozent": 44
+          "regen_prozent": 35
         },
         {
           "zeit": "23:00",
           "temp": 21.6,
           "regen_mm": 0.0,
-          "regen_prozent": 26
+          "regen_prozent": 29
         }
       ],
       "tage": [
@@ -11951,7 +11951,7 @@
           "datum": "2026-12-04",
           "max": 22.1,
           "min": 15.6,
-          "regen_prozent": 91,
+          "regen_prozent": 97,
           "regen_mm": 54.4,
           "wind_kmh": 27.9,
           "boeen_kmh": 57.2,
@@ -12003,7 +12003,7 @@
           "datum": "2026-12-05",
           "max": 18.8,
           "min": 12.9,
-          "regen_prozent": 8,
+          "regen_prozent": 7,
           "regen_mm": 0.0,
           "wind_kmh": 9.9,
           "boeen_kmh": 22.3,
@@ -12099,31 +12099,31 @@
           "zeit": "12:00",
           "temp": 16.2,
           "regen_mm": 6.1,
-          "regen_prozent": 88
+          "regen_prozent": 94
         },
         {
           "zeit": "13:00",
           "temp": 15.7,
           "regen_mm": 4.0,
-          "regen_prozent": 93
+          "regen_prozent": 95
         },
         {
           "zeit": "14:00",
           "temp": 15.9,
           "regen_mm": 0.0,
-          "regen_prozent": 73
+          "regen_prozent": 82
         },
         {
           "zeit": "15:00",
           "temp": 17.8,
           "regen_mm": 0.0,
-          "regen_prozent": 46
+          "regen_prozent": 42
         },
         {
           "zeit": "16:00",
           "temp": 18.5,
           "regen_mm": 0.4,
-          "regen_prozent": 19
+          "regen_prozent": 26
         },
         {
           "zeit": "17:00",
@@ -12135,37 +12135,37 @@
           "zeit": "18:00",
           "temp": 20.7,
           "regen_mm": 0.0,
-          "regen_prozent": 30
+          "regen_prozent": 22
         },
         {
           "zeit": "19:00",
           "temp": 21.4,
           "regen_mm": 0.0,
-          "regen_prozent": 24
+          "regen_prozent": 23
         },
         {
           "zeit": "20:00",
           "temp": 21.8,
           "regen_mm": 0.0,
-          "regen_prozent": 14
+          "regen_prozent": 10
         },
         {
           "zeit": "21:00",
           "temp": 21.6,
           "regen_mm": 0.0,
-          "regen_prozent": 12
+          "regen_prozent": 14
         },
         {
           "zeit": "22:00",
           "temp": 20.3,
           "regen_mm": 0.0,
-          "regen_prozent": 14
+          "regen_prozent": 15
         },
         {
           "zeit": "23:00",
           "temp": 20.1,
           "regen_mm": 0.0,
-          "regen_prozent": 15
+          "regen_prozent": 12
         }
       ],
       "tage": [
@@ -12184,7 +12184,7 @@
           "datum": "2026-12-05",
           "max": 18.8,
           "min": 12.9,
-          "regen_prozent": 8,
+          "regen_prozent": 7,
           "regen_mm": 0.0,
           "wind_kmh": 9.9,
           "boeen_kmh": 22.3,
@@ -12214,7 +12214,7 @@
           "datum": "2026-12-04",
           "max": 16.1,
           "min": 6.6,
-          "regen_prozent": 35,
+          "regen_prozent": 43,
           "regen_mm": 0.0,
           "wind_kmh": 20.2,
           "boeen_kmh": 36.4,
@@ -12225,7 +12225,7 @@
           "datum": "2026-12-05",
           "max": 19.4,
           "min": 12.4,
-          "regen_prozent": 52,
+          "regen_prozent": 49,
           "regen_mm": 4.0,
           "wind_kmh": 17.8,
           "boeen_kmh": 31.3,
@@ -12327,7 +12327,7 @@
           "zeit": "13:00",
           "temp": 8.6,
           "regen_mm": 0.0,
-          "regen_prozent": 2
+          "regen_prozent": 1
         },
         {
           "zeit": "14:00",
@@ -12339,55 +12339,55 @@
           "zeit": "15:00",
           "temp": 13.1,
           "regen_mm": 0.0,
-          "regen_prozent": 10
+          "regen_prozent": 12
         },
         {
           "zeit": "16:00",
           "temp": 14.0,
           "regen_mm": 0.0,
-          "regen_prozent": 19
+          "regen_prozent": 25
         },
         {
           "zeit": "17:00",
           "temp": 15.2,
           "regen_mm": 0.0,
-          "regen_prozent": 27
+          "regen_prozent": 29
         },
         {
           "zeit": "18:00",
           "temp": 15.2,
           "regen_mm": 0.0,
-          "regen_prozent": 22
+          "regen_prozent": 30
         },
         {
           "zeit": "19:00",
           "temp": 15.9,
           "regen_mm": 0.0,
-          "regen_prozent": 35
+          "regen_prozent": 43
         },
         {
           "zeit": "20:00",
           "temp": 15.7,
           "regen_mm": 0.0,
-          "regen_prozent": 22
+          "regen_prozent": 25
         },
         {
           "zeit": "21:00",
           "temp": 15.7,
           "regen_mm": 0.0,
-          "regen_prozent": 28
+          "regen_prozent": 25
         },
         {
           "zeit": "22:00",
           "temp": 16.1,
           "regen_mm": 0.0,
-          "regen_prozent": 22
+          "regen_prozent": 27
         },
         {
           "zeit": "23:00",
           "temp": 15.2,
           "regen_mm": 0.0,
-          "regen_prozent": 29
+          "regen_prozent": 28
         }
       ],
       "tage": [
@@ -12395,7 +12395,7 @@
           "datum": "2026-12-04",
           "max": 16.1,
           "min": 6.6,
-          "regen_prozent": 35,
+          "regen_prozent": 43,
           "regen_mm": 0.0,
           "wind_kmh": 20.2,
           "boeen_kmh": 36.4,
@@ -12406,7 +12406,7 @@
           "datum": "2026-12-05",
           "max": 19.4,
           "min": 12.4,
-          "regen_prozent": 52,
+          "regen_prozent": 49,
           "regen_mm": 4.0,
           "wind_kmh": 17.8,
           "boeen_kmh": 31.3,
@@ -12436,7 +12436,7 @@
           "datum": "2026-12-04",
           "max": 15.0,
           "min": 3.1,
-          "regen_prozent": 28,
+          "regen_prozent": 34,
           "regen_mm": 0.0,
           "wind_kmh": 9.4,
           "boeen_kmh": 23.4,
@@ -12447,7 +12447,7 @@
           "datum": "2026-12-05",
           "max": 17.8,
           "min": 11.3,
-          "regen_prozent": 51,
+          "regen_prozent": 48,
           "regen_mm": 2.2,
           "wind_kmh": 23.7,
           "boeen_kmh": 43.6,
@@ -12573,7 +12573,7 @@
           "zeit": "17:00",
           "temp": 12.6,
           "regen_mm": 0.0,
-          "regen_prozent": 1
+          "regen_prozent": 0
         },
         {
           "zeit": "18:00",
@@ -12591,25 +12591,25 @@
           "zeit": "20:00",
           "temp": 15.0,
           "regen_mm": 0.0,
-          "regen_prozent": 8
+          "regen_prozent": 9
         },
         {
           "zeit": "21:00",
           "temp": 13.9,
           "regen_mm": 0.0,
-          "regen_prozent": 13
+          "regen_prozent": 14
         },
         {
           "zeit": "22:00",
           "temp": 13.3,
           "regen_mm": 0.0,
-          "regen_prozent": 21
+          "regen_prozent": 31
         },
         {
           "zeit": "23:00",
           "temp": 12.2,
           "regen_mm": 0.0,
-          "regen_prozent": 28
+          "regen_prozent": 34
         }
       ],
       "tage": [
@@ -12617,7 +12617,7 @@
           "datum": "2026-12-04",
           "max": 15.0,
           "min": 3.1,
-          "regen_prozent": 28,
+          "regen_prozent": 34,
           "regen_mm": 0.0,
           "wind_kmh": 9.4,
           "boeen_kmh": 23.4,
@@ -12628,7 +12628,7 @@
           "datum": "2026-12-05",
           "max": 17.8,
           "min": 11.3,
-          "regen_prozent": 51,
+          "regen_prozent": 48,
           "regen_mm": 2.2,
           "wind_kmh": 23.7,
           "boeen_kmh": 43.6,
@@ -12658,7 +12658,7 @@
           "datum": "2026-12-04",
           "max": 15.4,
           "min": 4.7,
-          "regen_prozent": 15,
+          "regen_prozent": 14,
           "regen_mm": 0.0,
           "wind_kmh": 10.6,
           "boeen_kmh": 25.2,
@@ -12669,7 +12669,7 @@
           "datum": "2026-12-05",
           "max": 18.9,
           "min": 11.7,
-          "regen_prozent": 71,
+          "regen_prozent": 79,
           "regen_mm": 1.5,
           "wind_kmh": 17.2,
           "boeen_kmh": 37.8,
@@ -12825,13 +12825,13 @@
           "zeit": "22:00",
           "temp": 14.3,
           "regen_mm": 0.0,
-          "regen_prozent": 5
+          "regen_prozent": 4
         },
         {
           "zeit": "23:00",
           "temp": 13.3,
           "regen_mm": 0.0,
-          "regen_prozent": 15
+          "regen_prozent": 14
         }
       ],
       "tage": [
@@ -12839,7 +12839,7 @@
           "datum": "2026-12-04",
           "max": 15.4,
           "min": 4.7,
-          "regen_prozent": 15,
+          "regen_prozent": 14,
           "regen_mm": 0.0,
           "wind_kmh": 10.6,
           "boeen_kmh": 25.2,
@@ -12850,7 +12850,7 @@
           "datum": "2026-12-05",
           "max": 18.9,
           "min": 11.7,
-          "regen_prozent": 71,
+          "regen_prozent": 79,
           "regen_mm": 1.5,
           "wind_kmh": 17.2,
           "boeen_kmh": 37.8,
@@ -12880,7 +12880,7 @@
           "datum": "2026-12-04",
           "max": 14.9,
           "min": 3.9,
-          "regen_prozent": 23,
+          "regen_prozent": 24,
           "regen_mm": 0.4,
           "wind_kmh": 15.1,
           "boeen_kmh": 31.0,
@@ -12891,7 +12891,7 @@
           "datum": "2026-12-05",
           "max": 18.5,
           "min": 11.0,
-          "regen_prozent": 64,
+          "regen_prozent": 59,
           "regen_mm": 2.6,
           "wind_kmh": 21.8,
           "boeen_kmh": 42.8,
@@ -13041,19 +13041,19 @@
           "zeit": "21:00",
           "temp": 14.5,
           "regen_mm": 0.0,
-          "regen_prozent": 3
+          "regen_prozent": 4
         },
         {
           "zeit": "22:00",
           "temp": 13.8,
           "regen_mm": 0.0,
-          "regen_prozent": 8
+          "regen_prozent": 7
         },
         {
           "zeit": "23:00",
           "temp": 12.5,
           "regen_mm": 0.4,
-          "regen_prozent": 23
+          "regen_prozent": 24
         }
       ],
       "tage": [
@@ -13061,7 +13061,7 @@
           "datum": "2026-12-04",
           "max": 14.9,
           "min": 3.9,
-          "regen_prozent": 23,
+          "regen_prozent": 24,
           "regen_mm": 0.4,
           "wind_kmh": 15.1,
           "boeen_kmh": 31.0,
@@ -13072,7 +13072,7 @@
           "datum": "2026-12-05",
           "max": 18.5,
           "min": 11.0,
-          "regen_prozent": 64,
+          "regen_prozent": 59,
           "regen_mm": 2.6,
           "wind_kmh": 21.8,
           "boeen_kmh": 42.8,
